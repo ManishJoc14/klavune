@@ -1,0 +1,182 @@
+{
+  "black-abs": {
+    "default": {
+      "peakHz": 984.4,
+      "centroidHz": 1554.7
+    },
+    "space": {
+      "peakHz": 726.6,
+      "centroidHz": 1521.9
+    },
+    "enter": {
+      "peakHz": 890.6,
+      "centroidHz": 1085.3
+    },
+    "backspace": {
+      "peakHz": 843.8,
+      "centroidHz": 1229.4
+    }
+  },
+  "black-pbt": {
+    "default": {
+      "peakHz": 843.8,
+      "centroidHz": 1501.3
+    },
+    "space": {
+      "peakHz": 539.1,
+      "centroidHz": 1166.1
+    },
+    "enter": {
+      "peakHz": 843.8,
+      "centroidHz": 1514.4
+    },
+    "backspace": {
+      "peakHz": 1148.4,
+      "centroidHz": 1712.5
+    }
+  },
+  "blue": {
+    "default": {
+      "peakHz": 1242.2,
+      "centroidHz": 3993.1
+    },
+    "space": {
+      "peakHz": 820.3,
+      "centroidHz": 2699.9
+    },
+    "enter": {
+      "peakHz": 984.4,
+      "centroidHz": 1910.5
+    },
+    "backspace": {
+      "peakHz": 1007.8,
+      "centroidHz": 2723.6
+    }
+  },
+  "brown": {
+    "default": {
+      "peakHz": 1195.3,
+      "centroidHz": 2198.8
+    },
+    "space": {
+      "peakHz": 890.6,
+      "centroidHz": 1287.3
+    },
+    "enter": {
+      "peakHz": 585.9,
+      "centroidHz": 1724.4
+    },
+    "backspace": {
+      "peakHz": 890.6,
+      "centroidHz": 1781.4
+    }
+  },
+  "crystal": {
+    "default": {
+      "peakHz": 1101.6,
+      "centroidHz": 3173.8
+    },
+    "space": {
+      "peakHz": 773.4,
+      "centroidHz": 3338.6
+    },
+    "enter": {
+      "peakHz": 890.6,
+      "centroidHz": 2303.8
+    },
+    "backspace": {
+      "peakHz": 1007.8,
+      "centroidHz": 2664.0
+    }
+  },
+  "hako-violet": {
+    "default": {
+      "peakHz": 1171.9,
+      "centroidHz": 4340.7
+    },
+    "space": {
+      "peakHz": 796.9,
+      "centroidHz": 2236.9
+    },
+    "enter": {
+      "peakHz": 890.6,
+      "centroidHz": 1702.4
+    },
+    "backspace": {
+      "peakHz": 890.6,
+      "centroidHz": 1838.6
+    }
+  },
+  "midnight": {
+    "default": {
+      "peakHz": 562.5,
+      "centroidHz": 1343.5
+    },
+    "space": {
+      "peakHz": 93.8,
+      "centroidHz": 1462.0
+    },
+    "enter": {
+      "peakHz": 93.8,
+      "centroidHz": 1674.3
+    },
+    "backspace": {
+      "peakHz": 609.4,
+      "centroidHz": 1340.7
+    }
+  },
+  "obsidian": {
+    "default": {
+      "peakHz": 328.1,
+      "centroidHz": 2151.2
+    },
+    "space": {
+      "peakHz": 351.6,
+      "centroidHz": 1124.2
+    },
+    "enter": {
+      "peakHz": 398.4,
+      "centroidHz": 1764.5
+    },
+    "backspace": {
+      "peakHz": 375.0,
+      "centroidHz": 1908.5
+    }
+  },
+  "panda": {
+    "default": {
+      "peakHz": 1125.0,
+      "centroidHz": 2016.8
+    },
+    "space": {
+      "peakHz": 679.7,
+      "centroidHz": 1378.0
+    },
+    "enter": {
+      "peakHz": 656.2,
+      "centroidHz": 1867.0
+    },
+    "backspace": {
+      "peakHz": 773.4,
+      "centroidHz": 1569.9
+    }
+  },
+  "velvet": {
+    "default": {
+      "peakHz": 1218.8,
+      "centroidHz": 1944.8
+    },
+    "space": {
+      "peakHz": 937.5,
+      "centroidHz": 1465.8
+    },
+    "enter": {
+      "peakHz": 867.2,
+      "centroidHz": 1302.1
+    },
+    "backspace": {
+      "peakHz": 820.3,
+      "centroidHz": 1752.3
+    }
+  }
+}

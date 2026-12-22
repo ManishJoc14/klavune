@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "name": "Velvet",
+  "id": "velvet",
+  "author": "Klavune project",
+  "source": "499773",
+  "license": "CC0-1.0",
+  "sampleRate": 48000,
+  "sounds": {
+    "default": {
+      "down": [
+        "default-down-1.wav",
+        "default-down-2.wav",
+        "default-down-3.wav",
+        "default-down-4.wav"
+      ],
+      "up": [
+        "default-up-1.wav",
+        "default-up-2.wav",
+        "default-up-3.wav",
+        "default-up-4.wav"
+      ]
+    },
+    "space": {
+      "down": [
+        "space-down-1.wav",
+        "space-down-2.wav",
+        "space-down-3.wav",
+        "space-down-4.wav"
+      ],
+      "up": [
+        "space-up-1.wav",
+        "space-up-2.wav",
+        "space-up-3.wav",
+        "space-up-4.wav"
+      ]
+    },
+    "enter": {
+      "down": [
+        "enter-down-1.wav",
+        "enter-down-2.wav",
+        "enter-down-3.wav",
+        "enter-down-4.wav"
+      ],
+      "up": [
+        "enter-up-1.wav",
+        "enter-up-2.wav",
+        "enter-up-3.wav",
+        "enter-up-4.wav"
+      ]
+    },
+    "backspace": {
+      "down": [
+        "backspace-down-1.wav",
+        "backspace-down-2.wav",
+        "backspace-down-3.wav",
+        "backspace-down-4.wav"
+      ],
+      "up": [
+        "backspace-up-1.wav",
+        "backspace-up-2.wav",
+        "backspace-up-3.wav",
+        "backspace-up-4.wav"
+      ]
+    },
+    "shift": {
+      "down": [
+        "shift-down-1.wav",
+        "shift-down-2.wav",
+        "shift-down-3.wav",
+        "shift-down-4.wav"
+      ],
+      "up": [
+        "shift-up-1.wav",
+        "shift-up-2.wav",
+        "shift-up-3.wav",
+        "shift-up-4.wav"
+      ]
+    },
+    "tab": {
+      "down": [
+        "tab-down-1.wav",
+        "tab-down-2.wav",
+        "tab-down-3.wav",
+        "tab-down-4.wav"
+      ],
+      "up": [
+        "tab-up-1.wav",
+        "tab-up-2.wav",
+        "tab-up-3.wav",
+        "tab-up-4.wav"
+      ]
+    },
+    "escape": {
+      "down": [
+        "escape-down-1.wav",
+        "escape-down-2.wav",
+        "escape-down-3.wav",
+        "escape-down-4.wav"
+      ],
+      "up": [
+        "escape-up-1.wav",
+        "escape-up-2.wav",
+        "escape-up-3.wav",
+        "escape-up-4.wav"
+      ]
+    },
+    "arrows": {
+      "down": [
+        "arrows-down-1.wav",
+        "arrows-down-2.wav",
+        "arrows-down-3.wav",
+        "arrows-down-4.wav"
+      ],
+      "up": [
+        "arrows-up-1.wav",
+        "arrows-up-2.wav",
+        "arrows-up-3.wav",
+        "arrows-up-4.wav"
+      ]
+    },
+    "function": {
+      "down": [
+        "function-down-1.wav",
+        "function-down-2.wav",
+        "function-down-3.wav",
+        "function-down-4.wav"
+      ],
+      "up": [
+        "function-up-1.wav",
+        "function-up-2.wav",
+        "function-up-3.wav",
+        "function-up-4.wav"
+      ]
+    }
+  }
+}

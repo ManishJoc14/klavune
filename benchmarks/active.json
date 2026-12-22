@@ -1,0 +1,18 @@
+{
+  "mode": "active",
+  "ready": true,
+  "inputIdleMs": 42,
+  "duration": 4.0000895000000005,
+  "cpuPercent": 0.19530812998059166,
+  "workingSet": 18075648,
+  "privateBytes": 4423680,
+  "privateWorkingSet": 3706880,
+  "threads": 10,
+  "audio": {
+    "callbacks": 802,
+    "channels": 2,
+    "maximum_callback_ns": 355100,
+    "queue_drops": 0,
+    "sample_rate": 48000
+  }
+}

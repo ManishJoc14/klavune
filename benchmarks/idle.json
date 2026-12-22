@@ -1,0 +1,18 @@
+{
+  "mode": "idle",
+  "ready": true,
+  "inputIdleMs": 49,
+  "duration": 4.007580099999999,
+  "cpuPercent": 0.0,
+  "workingSet": 18087936,
+  "privateBytes": 4435968,
+  "privateWorkingSet": 3719168,
+  "threads": 10,
+  "audio": {
+    "callbacks": 802,
+    "channels": 2,
+    "maximum_callback_ns": 30900,
+    "queue_drops": 0,
+    "sample_rate": 48000
+  }
+}

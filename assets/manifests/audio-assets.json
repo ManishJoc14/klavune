@@ -1,0 +1,3166 @@
+{
+  "sources": {
+    "499773": {
+      "creator": "handygaber",
+      "origin": "third-party",
+      "sourceUrl": "https://freesound.org/people/handygaber/sounds/499773/",
+      "downloadUrl": "https://cdn.freesound.org/previews/499/499773_3236898-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUseAllowed": true,
+      "redistributionAllowed": true,
+      "attributionRequired": false,
+      "verificationStatus": "verified",
+      "licenseEvidencePath": "assets/recordings/499773.txt",
+      "evidenceSha256": "8b2ff9daf04848f4685b3e1d9ae7f2af3c83e5b32c701e383878480b7c91703e",
+      "acquiredAt": "2026-12-22",
+      "modifications": [
+        "Public HQ MP3 preview retained unchanged"
+      ]
+    },
+    "546165": {
+      "creator": "grcekh",
+      "origin": "third-party",
+      "sourceUrl": "https://freesound.org/people/grcekh/sounds/546165/",
+      "downloadUrl": "https://cdn.freesound.org/previews/546/546165_12206738-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUseAllowed": true,
+      "redistributionAllowed": true,
+      "attributionRequired": false,
+      "verificationStatus": "verified",
+      "licenseEvidencePath": "assets/recordings/546165.txt",
+      "evidenceSha256": "e703ce4600cebc85cc8e0df6924e2e9cd7818fdf2726b96477c487b0a07abf91",
+      "acquiredAt": "2026-12-22",
+      "modifications": [
+        "Public HQ MP3 preview retained unchanged"
+      ]
+    },
+    "546166": {
+      "creator": "grcekh",
+      "origin": "third-party",
+      "sourceUrl": "https://freesound.org/people/grcekh/sounds/546166/",
+      "downloadUrl": "https://cdn.freesound.org/previews/546/546166_12206738-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUseAllowed": true,
+      "redistributionAllowed": true,
+      "attributionRequired": false,
+      "verificationStatus": "verified",
+      "licenseEvidencePath": "assets/recordings/546166.txt",
+      "evidenceSha256": "971a015a0d21a951b443afbe245f94356992184f196f98bf94b8faf29a3aa843",
+      "acquiredAt": "2026-12-22",
+      "modifications": [
+        "Public HQ MP3 preview retained unchanged"
+      ]
+    },
+    "546167": {
+      "creator": "grcekh",
+      "origin": "third-party",
+      "sourceUrl": "https://freesound.org/people/grcekh/sounds/546167/",
+      "downloadUrl": "https://cdn.freesound.org/previews/546/546167_12206738-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "commercialUseAllowed": true,
+      "redistributionAllowed": true,
+      "attributionRequired": false,
+      "verificationStatus": "verified",
+      "licenseEvidencePath": "assets/recordings/546167.txt",
+      "evidenceSha256": "0995e35cdd5642407e4edb55e8172dad9a7de66c5a291970f1ce7f47475da1a0",
+      "acquiredAt": "2026-12-22",
+      "modifications": [
+        "Public HQ MP3 preview retained unchanged"
+      ]
+    }
+  },
+  "profiles": {
+    "velvet": {
+      "source": "499773",
+      "speed": 0.97,
+      "lowpassHz": 8500,
+      "peak": 0.62,
+      "seed": 508273,
+      "layer": null,
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding"
+      ]
+    },
+    "obsidian": {
+      "source": "546165",
+      "speed": 0.86,
+      "lowpassHz": 5400,
+      "peak": 0.68,
+      "seed": 551565,
+      "layer": null,
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding"
+      ]
+    },
+    "crystal": {
+      "source": "546166",
+      "speed": 1.02,
+      "lowpassHz": 14500,
+      "peak": 0.61,
+      "seed": 560666,
+      "layer": null,
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding"
+      ]
+    },
+    "midnight": {
+      "source": "546165",
+      "speed": 1.04,
+      "lowpassHz": 3200,
+      "peak": 0.39,
+      "seed": 549365,
+      "layer": null,
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding"
+      ]
+    },
+    "black-abs": {
+      "source": "499773",
+      "speed": 0.89,
+      "lowpassHz": 9700,
+      "peak": 0.63,
+      "seed": 509473,
+      "layer": [
+        3.6,
+        1.19,
+        0.16
+      ],
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding",
+        "Additional delayed impact"
+      ]
+    },
+    "black-pbt": {
+      "source": "499773",
+      "speed": 0.79,
+      "lowpassHz": 6500,
+      "peak": 0.69,
+      "seed": 506273,
+      "layer": [
+        1.9,
+        0.69,
+        0.35
+      ],
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding",
+        "Additional delayed impact"
+      ]
+    },
+    "blue": {
+      "source": "546166",
+      "speed": 1.09,
+      "lowpassHz": 17900,
+      "peak": 0.59,
+      "seed": 564066,
+      "layer": [
+        7.8,
+        1.59,
+        0.76
+      ],
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding",
+        "Additional delayed impact"
+      ]
+    },
+    "brown": {
+      "source": "499773",
+      "speed": 0.98,
+      "lowpassHz": 7600,
+      "peak": 0.6,
+      "seed": 507373,
+      "layer": [
+        4.2,
+        1.15,
+        0.32
+      ],
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding",
+        "Additional delayed impact"
+      ]
+    },
+    "panda": {
+      "source": "546167",
+      "speed": 0.81,
+      "lowpassHz": 11500,
+      "peak": 0.69,
+      "seed": 557667,
+      "layer": [
+        3.4,
+        0.68,
+        0.57
+      ],
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding",
+        "Additional delayed impact"
+      ]
+    },
+    "hako-violet": {
+      "source": "546167",
+      "speed": 1,
+      "lowpassHz": 15700,
+      "peak": 0.58,
+      "seed": 561867,
+      "layer": null,
+      "generatedAt": "2026-12-22",
+      "modifications": [
+        "Mono 48 kHz, transient isolation, spectral selection, pitch, filtering, fades, gain, wide key layering and PCM16 encoding"
+      ]
+    }
+  },
+  "files": {
+    "assets/recordings/499773.mp3": {
+      "source": "499773",
+      "sha256": "0c5d95cc046dfc52dcf88a956019b4d77a220999f0412bb3b6ef25484028980c"
+    },
+    "assets/recordings/546165.mp3": {
+      "source": "546165",
+      "sha256": "74dedf4ddf048dc4283e17dec5319502ec4a6b7bc71bb9f8166dff06d7a2f371"
+    },
+    "assets/recordings/546166.mp3": {
+      "source": "546166",
+      "sha256": "1a8bf2c474bbf962f732b32971983ecfb7c75f71afcef4eab0631a62f87dbc27"
+    },
+    "assets/recordings/546167.mp3": {
+      "source": "546167",
+      "sha256": "c72aea6e089a572e3a466305523b3ad4ab96be437c42c1e51ac1c4254943e1b3"
+    },
+    "soundpacks/velvet/bank.ktb": {
+      "source": "499773",
+      "sha256": "07c0a22c1ab68d792ee3758c77a0303097ee8db4bf4dab1579ea37188bbf0dec"
+    },
+    "apps/website/public/audio/velvet/arrows-down-1.wav": {
+      "source": "499773",
+      "sha256": "f7118091937425569704065cb339af0b591dd465b2419eb0fba708ba2c9f598f"
+    },
+    "apps/website/public/audio/velvet/arrows-down-2.wav": {
+      "source": "499773",
+      "sha256": "36ce2d31ce48f873d846b75f3db36023a839a3822c602399542eef6851a071a5"
+    },
+    "apps/website/public/audio/velvet/arrows-down-3.wav": {
+      "source": "499773",
+      "sha256": "0409c455906a20a6b5ab72cd885b2a1e03af0e405baa8e97dd4ffdfbe4f6f2c7"
+    },
+    "apps/website/public/audio/velvet/arrows-down-4.wav": {
+      "source": "499773",
+      "sha256": "910dcb2c76372e0f50d2e993e5487c8c212e341ef866701119afafb99e6f0433"
+    },
+    "apps/website/public/audio/velvet/arrows-up-1.wav": {
+      "source": "499773",
+      "sha256": "b963913d5a9edb7e9dc6e6d0575917b1a58cd8788782905c18ef63d78b1691a1"
+    },
+    "apps/website/public/audio/velvet/arrows-up-2.wav": {
+      "source": "499773",
+      "sha256": "0383eca2bb06d831014e5c8dbf374efd8dde9c635d8de7b1fed03e56ec38624c"
+    },
+    "apps/website/public/audio/velvet/arrows-up-3.wav": {
+      "source": "499773",
+      "sha256": "801a73a94ff1d837a08bf2ce737bbcbfebfac96e70212ffb7243067338e9d6e0"
+    },
+    "apps/website/public/audio/velvet/arrows-up-4.wav": {
+      "source": "499773",
+      "sha256": "1e8cdd41f2f1cb8ac5edcd266ea0b170040ab94d0e1d25e9db9f6e5127ca730f"
+    },
+    "apps/website/public/audio/velvet/backspace-down-1.wav": {
+      "source": "499773",
+      "sha256": "9924f920e599415e76533fc7c94f7f43e354311287c4d24fe3c913003c822ebf"
+    },
+    "apps/website/public/audio/velvet/backspace-down-2.wav": {
+      "source": "499773",
+      "sha256": "2ce0ec109918382782d4f83e993ba346ad41f8b2b51fdd6caf4afd72d38cc5e8"
+    },
+    "apps/website/public/audio/velvet/backspace-down-3.wav": {
+      "source": "499773",
+      "sha256": "e9de60224c64a51991c6e24f840df50f4982e0d1f4bf095de68027027086fc9d"
+    },
+    "apps/website/public/audio/velvet/backspace-down-4.wav": {
+      "source": "499773",
+      "sha256": "dbc6b58834f7ac3e89477c909767f2a22ecc25b811d1417c9c32f88554537dff"
+    },
+    "apps/website/public/audio/velvet/backspace-up-1.wav": {
+      "source": "499773",
+      "sha256": "4de15653722a4d4fa0d3199fd02eee861a5f05397752515e11784bf119881164"
+    },
+    "apps/website/public/audio/velvet/backspace-up-2.wav": {
+      "source": "499773",
+      "sha256": "766eac8e1a251dc945360e3a9b37ec2261187657e7542b737e25e4b672ecb0d4"
+    },
+    "apps/website/public/audio/velvet/backspace-up-3.wav": {
+      "source": "499773",
+      "sha256": "09a0a49b57cc3b2215924066d2f737a7762362b2ca912ace2361c06b3ac91e12"
+    },
+    "apps/website/public/audio/velvet/backspace-up-4.wav": {
+      "source": "499773",
+      "sha256": "79cc8f5ec491f6ef6863258fbdb4044cd71675a5529d5cf8843e6bb2e5c4bd07"
+    },
+    "apps/website/public/audio/velvet/default-down-1.wav": {
+      "source": "499773",
+      "sha256": "844e771788386dd347f11eed53812cd9bf5bc1da0aa8df0e8bb7641576ff2ba5"
+    },
+    "apps/website/public/audio/velvet/default-down-2.wav": {
+      "source": "499773",
+      "sha256": "0b139a9fcb4b41ec4344513077e46a535a256b0daa306339537a928b36e440f2"
+    },
+    "apps/website/public/audio/velvet/default-down-3.wav": {
+      "source": "499773",
+      "sha256": "e2af116a1f12463458de59250df68fce336527a8802bc84d9b57661d6a7eb1ab"
+    },
+    "apps/website/public/audio/velvet/default-down-4.wav": {
+      "source": "499773",
+      "sha256": "4c610ff6ce4d4847d9a8744ba93d40dfec339565e94555f4df666ad4b4415a06"
+    },
+    "apps/website/public/audio/velvet/default-up-1.wav": {
+      "source": "499773",
+      "sha256": "64ac2c8e558f72b3b99abb771b9654116f8998c1e386e7cc89b87c409faea969"
+    },
+    "apps/website/public/audio/velvet/default-up-2.wav": {
+      "source": "499773",
+      "sha256": "922122be7046fa2097884b8bb942c5bb242089fb37445092d61063ddeafd172c"
+    },
+    "apps/website/public/audio/velvet/default-up-3.wav": {
+      "source": "499773",
+      "sha256": "729e22ff0f7c52e2bde1b041506c01ac80b7816a1ff141deca7cf282bbde1320"
+    },
+    "apps/website/public/audio/velvet/default-up-4.wav": {
+      "source": "499773",
+      "sha256": "99d53091563b2250176780727658f9253c35aaa3c4ac8c9fcea1c9668ecf9271"
+    },
+    "apps/website/public/audio/velvet/enter-down-1.wav": {
+      "source": "499773",
+      "sha256": "1d143bb7b8eaf103668d3defcf6bf7d6416a772756298ba2d3bc61b0acc23f63"
+    },
+    "apps/website/public/audio/velvet/enter-down-2.wav": {
+      "source": "499773",
+      "sha256": "0258a3d54dc1b5f7c299330eb1652458bc0ba40710838ff33e27741909d379b7"
+    },
+    "apps/website/public/audio/velvet/enter-down-3.wav": {
+      "source": "499773",
+      "sha256": "a5ec226c31b426144a4cba5c70e0627c580bd7a9f118e6d8e89319a2abbefdeb"
+    },
+    "apps/website/public/audio/velvet/enter-down-4.wav": {
+      "source": "499773",
+      "sha256": "c8caf024c86f35b2d167ff9e894867c6552298cff7e58bf41152e60f55b3374f"
+    },
+    "apps/website/public/audio/velvet/enter-up-1.wav": {
+      "source": "499773",
+      "sha256": "5d687351159f0f384c7d92d47aebf6a790456d887a10e1ea2a3ac1d97fa4576b"
+    },
+    "apps/website/public/audio/velvet/enter-up-2.wav": {
+      "source": "499773",
+      "sha256": "389eb296bd7f73025d80434006404baf164f9f0c5b9c4c364f031a17ec0ed4aa"
+    },
+    "apps/website/public/audio/velvet/enter-up-3.wav": {
+      "source": "499773",
+      "sha256": "15fa6b6881a69353eb79b2a021ed59614f7b08e6ba03d16855964f314deb9ba4"
+    },
+    "apps/website/public/audio/velvet/enter-up-4.wav": {
+      "source": "499773",
+      "sha256": "a954a60cbaef56c8a77a7504b21e1bdc1b15022fbfe36d0e709e05d04e1bc662"
+    },
+    "apps/website/public/audio/velvet/escape-down-1.wav": {
+      "source": "499773",
+      "sha256": "4b11fe36969b8e1028aa8a354c194967f0814ef5dee2e2560c17c403714b479c"
+    },
+    "apps/website/public/audio/velvet/escape-down-2.wav": {
+      "source": "499773",
+      "sha256": "28710f2fcbfd8308d8d6e6ac54ba13ee19434048f44d1cd01d09234174f5335b"
+    },
+    "apps/website/public/audio/velvet/escape-down-3.wav": {
+      "source": "499773",
+      "sha256": "2ce4006fd3e641d10e56ed42e02cd3dc2c3f1758f5847106d696b5a3afc356d4"
+    },
+    "apps/website/public/audio/velvet/escape-down-4.wav": {
+      "source": "499773",
+      "sha256": "ce1bdcb5ca70b45ff0d5e86b2ad6fb6a98f4eda831c3b96b456325db7eebd4b9"
+    },
+    "apps/website/public/audio/velvet/escape-up-1.wav": {
+      "source": "499773",
+      "sha256": "4149d7541cc4fdf14fdd9ba6a274572f6e33cab22bebfeb2eeb5632b1921606c"
+    },
+    "apps/website/public/audio/velvet/escape-up-2.wav": {
+      "source": "499773",
+      "sha256": "a7d2b20e39b6897c9230aa22dedeaa7b4006c3cf31e7fa81cc83ea2426025b76"
+    },
+    "apps/website/public/audio/velvet/escape-up-3.wav": {
+      "source": "499773",
+      "sha256": "2e7922e69e252959ad8a3eca9d3e44b57ec3236c8e6e1e5417f0c65e2bd15081"
+    },
+    "apps/website/public/audio/velvet/escape-up-4.wav": {
+      "source": "499773",
+      "sha256": "30b31ab7e56c3bc16086fdc3ba59f4c025f67d59407e78c7ba59c54d76c3ae6b"
+    },
+    "apps/website/public/audio/velvet/function-down-1.wav": {
+      "source": "499773",
+      "sha256": "4cf9bc32dab7bd256e9285eb3574e05fc34e1b08b2269e55e8077932c387efca"
+    },
+    "apps/website/public/audio/velvet/function-down-2.wav": {
+      "source": "499773",
+      "sha256": "96258e2cee136ea0a2fbe05197622db3f56eeecafe7452ffcd4e04142a39c952"
+    },
+    "apps/website/public/audio/velvet/function-down-3.wav": {
+      "source": "499773",
+      "sha256": "ec922a85e2ea0c10943410cc990e9ffe0a86efbc193b82b77410b02f040366fc"
+    },
+    "apps/website/public/audio/velvet/function-down-4.wav": {
+      "source": "499773",
+      "sha256": "9fe7cb97c5869f45f998fc97de51dd6eff44442889166246d946473cd2b8a616"
+    },
+    "apps/website/public/audio/velvet/function-up-1.wav": {
+      "source": "499773",
+      "sha256": "913ce5de88b334a72346b4190c430f20b000e51b7030fe08067da2e965f580ee"
+    },
+    "apps/website/public/audio/velvet/function-up-2.wav": {
+      "source": "499773",
+      "sha256": "b9b6fc2c53849587df9767f1804f87c20baea06983431907a5cdd1c7c2eabb53"
+    },
+    "apps/website/public/audio/velvet/function-up-3.wav": {
+      "source": "499773",
+      "sha256": "daa0da68c305487de91260155682d940a5956c809f0850066140331432764aa0"
+    },
+    "apps/website/public/audio/velvet/function-up-4.wav": {
+      "source": "499773",
+      "sha256": "9d003a4f63e887712d60e94d0a25e40925312e9cf32f25b6c588cad1a1fc11eb"
+    },
+    "apps/website/public/audio/velvet/shift-down-1.wav": {
+      "source": "499773",
+      "sha256": "2a2f42db97744231ca137bddf093ee480b421c9835aa8ad2693c8e3a32329321"
+    },
+    "apps/website/public/audio/velvet/shift-down-2.wav": {
+      "source": "499773",
+      "sha256": "ede97019ae80ad433b0d17498fae31d022fa3c06592070ced3c8d4ebf7b26b15"
+    },
+    "apps/website/public/audio/velvet/shift-down-3.wav": {
+      "source": "499773",
+      "sha256": "69018934619f31021e3084a518fd6e849975e0fe61a532d33ec525dba5dc50a3"
+    },
+    "apps/website/public/audio/velvet/shift-down-4.wav": {
+      "source": "499773",
+      "sha256": "afa3af48c566d0af2d436e61d7ed0005e1d979b91fd1d399d76f2c61c08dc93c"
+    },
+    "apps/website/public/audio/velvet/shift-up-1.wav": {
+      "source": "499773",
+      "sha256": "5d253cff4eec8a64cbf8ff132b93faf80ce96e9d089b6e26aa02ce803268ec98"
+    },
+    "apps/website/public/audio/velvet/shift-up-2.wav": {
+      "source": "499773",
+      "sha256": "1d86a4f93c59ce39e6acd24a5f05e1492ed14ce22f6d24a16cbe5abe027874c6"
+    },
+    "apps/website/public/audio/velvet/shift-up-3.wav": {
+      "source": "499773",
+      "sha256": "0b16e223cbf20f781f314485cec01c56dd0b79f4ef84ae4dc3195152d2b44053"
+    },
+    "apps/website/public/audio/velvet/shift-up-4.wav": {
+      "source": "499773",
+      "sha256": "24f38d9d80f0335ee82990c39f295c69c74be719162e2678bf9fe9c94ffa6b2a"
+    },
+    "apps/website/public/audio/velvet/space-down-1.wav": {
+      "source": "499773",
+      "sha256": "1a93be08cdd022bfb523c42160b781e225869df69101ec4cbb5851d3eac7a7c9"
+    },
+    "apps/website/public/audio/velvet/space-down-2.wav": {
+      "source": "499773",
+      "sha256": "c693b0495fc3d3d09fe9208bbde20dea392fd90e1edb4a8a3607fe276c02e2e1"
+    },
+    "apps/website/public/audio/velvet/space-down-3.wav": {
+      "source": "499773",
+      "sha256": "d090a8ca77dcff55ba45b84bf65a9b6275a266f739d61bd0a5c4eda7bdbbbf6b"
+    },
+    "apps/website/public/audio/velvet/space-down-4.wav": {
+      "source": "499773",
+      "sha256": "1b085cb8413d1267966c2c03ac4579339bbff6e609ad359d65c02beb662770c1"
+    },
+    "apps/website/public/audio/velvet/space-up-1.wav": {
+      "source": "499773",
+      "sha256": "3cbeda006c8b2be41a58a937c2e8c5beda94e277ce3d4eeba60d4043776b9e11"
+    },
+    "apps/website/public/audio/velvet/space-up-2.wav": {
+      "source": "499773",
+      "sha256": "26d74cacf9cb977879529652f144f780ed4f3798fd0da0daefd87f4e12f6f8d9"
+    },
+    "apps/website/public/audio/velvet/space-up-3.wav": {
+      "source": "499773",
+      "sha256": "c171c4c39177ece57eccc98c737c44bfc8759c35efe72dd2c91ab59a4fb06423"
+    },
+    "apps/website/public/audio/velvet/space-up-4.wav": {
+      "source": "499773",
+      "sha256": "464e59485fc620a08069e8527980bd2670cbac58237f5ff395938352d3aab36c"
+    },
+    "apps/website/public/audio/velvet/tab-down-1.wav": {
+      "source": "499773",
+      "sha256": "fde7d0705fb0d78b4848c4d27bab3dba4334d532462dd85797f45ed851182c0c"
+    },
+    "apps/website/public/audio/velvet/tab-down-2.wav": {
+      "source": "499773",
+      "sha256": "e62397d8fe05c673652fd2cbece44a774d7d5aa07e3af38b25d9656b5bd15667"
+    },
+    "apps/website/public/audio/velvet/tab-down-3.wav": {
+      "source": "499773",
+      "sha256": "0df8167427c9c15dad441187096a7dadec1e9ab76993fbf4f09fa4efc08878b0"
+    },
+    "apps/website/public/audio/velvet/tab-down-4.wav": {
+      "source": "499773",
+      "sha256": "3a9a78266ce10dff3d55a52f07362c7d0007d4059472a7fc4e12e91e9706e5fc"
+    },
+    "apps/website/public/audio/velvet/tab-up-1.wav": {
+      "source": "499773",
+      "sha256": "87d1ad3cc1c60e92045cd382c47e87e649db9a104d744a54ff5de2544b174015"
+    },
+    "apps/website/public/audio/velvet/tab-up-2.wav": {
+      "source": "499773",
+      "sha256": "ee0ee782ce5f47e8ec6015a57c6a5c9e124347a8a6c9ae10383188b3dfa64ddb"
+    },
+    "apps/website/public/audio/velvet/tab-up-3.wav": {
+      "source": "499773",
+      "sha256": "2a08de40daaa8a199ff2b9d5045ed741dc15ceff6256dce051df57f59e53c8f7"
+    },
+    "apps/website/public/audio/velvet/tab-up-4.wav": {
+      "source": "499773",
+      "sha256": "bb641dc56ebe14e68aefa0626a9a38e68e91e0e2bd79b7f163e233b7286f03a1"
+    },
+    "soundpacks/obsidian/bank.ktb": {
+      "source": "546165",
+      "sha256": "9a4e1e4ab5ca870de80a65d1dffda615f5f82bcd4b98539de82135f12172296d"
+    },
+    "apps/website/public/audio/obsidian/arrows-down-1.wav": {
+      "source": "546165",
+      "sha256": "f204a43e1c9ec5349a90b9eed7060d7ce796bc34fd31bd8d04fd4d3257c6e3cd"
+    },
+    "apps/website/public/audio/obsidian/arrows-down-2.wav": {
+      "source": "546165",
+      "sha256": "5ca33b61e017c2cfe113b26db9479d1788887ace53652cdaad2d857ba56c2702"
+    },
+    "apps/website/public/audio/obsidian/arrows-down-3.wav": {
+      "source": "546165",
+      "sha256": "b31f0bcdd543034ae7a1aaccc5cd694e5f53233c6648cb406ef7effcaee05d0b"
+    },
+    "apps/website/public/audio/obsidian/arrows-down-4.wav": {
+      "source": "546165",
+      "sha256": "1d80db21f5ce00a2e0cfb23859284218c395e30bcda9c2cd21e5d8ac2fef8d9f"
+    },
+    "apps/website/public/audio/obsidian/arrows-up-1.wav": {
+      "source": "546165",
+      "sha256": "4ffef9f4892cf09b0b4d89780471edf97fc055527227e09b01f60175055b8c52"
+    },
+    "apps/website/public/audio/obsidian/arrows-up-2.wav": {
+      "source": "546165",
+      "sha256": "5db94ee3b257dadce857fe2807b906cb5113a87188ad063d07f8dbb7fe46cde1"
+    },
+    "apps/website/public/audio/obsidian/arrows-up-3.wav": {
+      "source": "546165",
+      "sha256": "55bd054e1c44fdc955a62272d20c5c956c21a68b2be77181045701703381580c"
+    },
+    "apps/website/public/audio/obsidian/arrows-up-4.wav": {
+      "source": "546165",
+      "sha256": "26e41d354a317572d2cec4cc49dae98a3d27a2dfa8b2459389df31095de945e5"
+    },
+    "apps/website/public/audio/obsidian/backspace-down-1.wav": {
+      "source": "546165",
+      "sha256": "35db6a3eeabedda3e46dbc4eda323650130fdcaaa07300dd622574a1ff985668"
+    },
+    "apps/website/public/audio/obsidian/backspace-down-2.wav": {
+      "source": "546165",
+      "sha256": "17abeb88d8d391886bc9ebb0b79844fc562a871836dfbeace5cea36cfd650c10"
+    },
+    "apps/website/public/audio/obsidian/backspace-down-3.wav": {
+      "source": "546165",
+      "sha256": "ce274a4a4da2e2f300c9f97637a42cce5e91f8503b0b4fe204b67462ccdc31d0"
+    },
+    "apps/website/public/audio/obsidian/backspace-down-4.wav": {
+      "source": "546165",
+      "sha256": "223fa711710474691fcefea5777d955da822296abf73c3d7d82664204fd24680"
+    },
+    "apps/website/public/audio/obsidian/backspace-up-1.wav": {
+      "source": "546165",
+      "sha256": "581cc42efa37e2e196b1d2e7d588abd80239e9c518a708c920aae680bd4e0a4f"
+    },
+    "apps/website/public/audio/obsidian/backspace-up-2.wav": {
+      "source": "546165",
+      "sha256": "f73fdafec94b0e519cb6d75c4bea7e2d876340bca8d9e125004a4d82ffdc4c31"
+    },
+    "apps/website/public/audio/obsidian/backspace-up-3.wav": {
+      "source": "546165",
+      "sha256": "3b70a7affc18a270ce0ffe1698f13dd7a5e949283e18b4a2502210c3aea2229b"
+    },
+    "apps/website/public/audio/obsidian/backspace-up-4.wav": {
+      "source": "546165",
+      "sha256": "b80f1c84c2c2c0945adb401ed07e65772a0a0ee65d1032dcfc9f6d05a944b499"
+    },
+    "apps/website/public/audio/obsidian/default-down-1.wav": {
+      "source": "546165",
+      "sha256": "8ed76d2cc93fa2ba49c2fb08429c1c13514ce964af82aa88f4d8d8d72412ec99"
+    },
+    "apps/website/public/audio/obsidian/default-down-2.wav": {
+      "source": "546165",
+      "sha256": "4218253b004694e3af7cac57d377ef77feb19066e01384bad869c5dab803fdc1"
+    },
+    "apps/website/public/audio/obsidian/default-down-3.wav": {
+      "source": "546165",
+      "sha256": "f76b205280c065fd0f034a982fdc25c51f2fb0e205e919ea0d06b313051a6092"
+    },
+    "apps/website/public/audio/obsidian/default-down-4.wav": {
+      "source": "546165",
+      "sha256": "a52135ab79697f16befb160f2d6535f4c6081180b0a2f1bd290f3dce986f8522"
+    },
+    "apps/website/public/audio/obsidian/default-up-1.wav": {
+      "source": "546165",
+      "sha256": "09727b62111152739bbff7b27decf046da1480d33c6b1c17abf1c3383e204a00"
+    },
+    "apps/website/public/audio/obsidian/default-up-2.wav": {
+      "source": "546165",
+      "sha256": "3a2da357b08c3b6ef2b81cb839db9131c86c6fcc83ccc8eb0d44e2f3a783cfff"
+    },
+    "apps/website/public/audio/obsidian/default-up-3.wav": {
+      "source": "546165",
+      "sha256": "d2da903163df6ce741ed5cdd795b8de806d1bce6a870ec8172b8adcc0322c447"
+    },
+    "apps/website/public/audio/obsidian/default-up-4.wav": {
+      "source": "546165",
+      "sha256": "d8ed29ad89c4d31d70a8171f478f6d2452ce7b7ed8c8d014a028995a4960d0fe"
+    },
+    "apps/website/public/audio/obsidian/enter-down-1.wav": {
+      "source": "546165",
+      "sha256": "3daadfb0f89c6d79b4df0e8cee60be2efb4317f403b6d4b3a271781dc765cf1d"
+    },
+    "apps/website/public/audio/obsidian/enter-down-2.wav": {
+      "source": "546165",
+      "sha256": "a24cdca73f1920afe15fddbaa398bc205c2c649694b99df2d7be459ffc0a1875"
+    },
+    "apps/website/public/audio/obsidian/enter-down-3.wav": {
+      "source": "546165",
+      "sha256": "e47a0bb964cb483fad4e932c05b12b641b5136eac16bda861ffa425c847104ba"
+    },
+    "apps/website/public/audio/obsidian/enter-down-4.wav": {
+      "source": "546165",
+      "sha256": "c6dce5f75e94e23639b85485ac99d19051d83418d4c673033e308dddfa1bd308"
+    },
+    "apps/website/public/audio/obsidian/enter-up-1.wav": {
+      "source": "546165",
+      "sha256": "80f238c89b3845e06adcfc26c79e413ab7959cc607de836e06069faaeb05eac3"
+    },
+    "apps/website/public/audio/obsidian/enter-up-2.wav": {
+      "source": "546165",
+      "sha256": "f1602fb5e615e37fb4359eb483cb42f42f5e29267c0f50179238958a2c4dddff"
+    },
+    "apps/website/public/audio/obsidian/enter-up-3.wav": {
+      "source": "546165",
+      "sha256": "ff091487c93b7c12b2704f0186562741c05e108e798c90e2908e58c68d1b552d"
+    },
+    "apps/website/public/audio/obsidian/enter-up-4.wav": {
+      "source": "546165",
+      "sha256": "25c9304e662e88c12b90abe616f057fb2eb17946e2464d12268649db8b156b1b"
+    },
+    "apps/website/public/audio/obsidian/escape-down-1.wav": {
+      "source": "546165",
+      "sha256": "465d053f34af99320efebddf8192cdfa16eddfdcf425ce154a6b8ee63ff0c2d7"
+    },
+    "apps/website/public/audio/obsidian/escape-down-2.wav": {
+      "source": "546165",
+      "sha256": "8962d9b084cfe5f6d59c06220c925e4db0c5f3425714354d4d9ff48610e3e6a7"
+    },
+    "apps/website/public/audio/obsidian/escape-down-3.wav": {
+      "source": "546165",
+      "sha256": "a0319118d3a6d1909793e68f07b1ce600a90fdb82dcc2883557be051906077af"
+    },
+    "apps/website/public/audio/obsidian/escape-down-4.wav": {
+      "source": "546165",
+      "sha256": "8b4ad494bc504e8e1764aaa24d522148bdd4f3a0ea3815ca82a1912f46c19311"
+    },
+    "apps/website/public/audio/obsidian/escape-up-1.wav": {
+      "source": "546165",
+      "sha256": "69133de7b17eca433fa1210db14b576f6fb4ec54a1d7d576944fc6c22515e328"
+    },
+    "apps/website/public/audio/obsidian/escape-up-2.wav": {
+      "source": "546165",
+      "sha256": "8996eef8b7cfdfe5d749a410c255cfca394009a7eeab2d3f9479d5f2026399cd"
+    },
+    "apps/website/public/audio/obsidian/escape-up-3.wav": {
+      "source": "546165",
+      "sha256": "5203f1afe6bf9b0d0e7bf47c6151c0ce31ac3d621994ff09759b5479366ae8af"
+    },
+    "apps/website/public/audio/obsidian/escape-up-4.wav": {
+      "source": "546165",
+      "sha256": "c27e23358002172994a2ab719931241c859608031f8c133cc42b161d227e6fb0"
+    },
+    "apps/website/public/audio/obsidian/function-down-1.wav": {
+      "source": "546165",
+      "sha256": "f8804a78cc9cd1595a94d250f3e35d41ed8ee4afe0ae9f38e120901348d8e9a5"
+    },
+    "apps/website/public/audio/obsidian/function-down-2.wav": {
+      "source": "546165",
+      "sha256": "f7ccaf881f7989e055f0ca37ca6cc4a29303159ba793bbbc8c444426b95e39b3"
+    },
+    "apps/website/public/audio/obsidian/function-down-3.wav": {
+      "source": "546165",
+      "sha256": "2fc649ffa395ed213460180125e6f08f39883cced0a799ec18580dd10bc1089f"
+    },
+    "apps/website/public/audio/obsidian/function-down-4.wav": {
+      "source": "546165",
+      "sha256": "b5d8ed5b0bb3f136acbe19543542cff67faa4739e0a698fd71a363bdd6ef71e3"
+    },
+    "apps/website/public/audio/obsidian/function-up-1.wav": {
+      "source": "546165",
+      "sha256": "54abfed4f015793402362516b56562bb5b08f53121b8986987e77c0791764edd"
+    },
+    "apps/website/public/audio/obsidian/function-up-2.wav": {
+      "source": "546165",
+      "sha256": "c5418b60683d9eaaf62666796741d7b5c8d2a045db63a6f447dc4769a2640183"
+    },
+    "apps/website/public/audio/obsidian/function-up-3.wav": {
+      "source": "546165",
+      "sha256": "f7d896bfcb40d08e063087cf0bf3e00c60d67768c57d0be75420492cec8f4c08"
+    },
+    "apps/website/public/audio/obsidian/function-up-4.wav": {
+      "source": "546165",
+      "sha256": "cded40b6ed81740f606307e5f624f8eb834f6aef1cb074a35301c531ed8ae4ce"
+    },
+    "apps/website/public/audio/obsidian/shift-down-1.wav": {
+      "source": "546165",
+      "sha256": "d5e00326dc7ec329a8a74bf99bfe430da86fce473070f55678b3280f44849af6"
+    },
+    "apps/website/public/audio/obsidian/shift-down-2.wav": {
+      "source": "546165",
+      "sha256": "ded521a2a0c3b30d45b989fb4d96c649e510c6397549e9161f0d98ecc3b00148"
+    },
+    "apps/website/public/audio/obsidian/shift-down-3.wav": {
+      "source": "546165",
+      "sha256": "1429e3603e2220b025bcaf71c5ca9855dfcd80c033d2ae024f28a95673bd1aca"
+    },
+    "apps/website/public/audio/obsidian/shift-down-4.wav": {
+      "source": "546165",
+      "sha256": "2d813c8db73794d36e888e8e2e736832b411ed4cc8bb7e5e3b63dec8844fb972"
+    },
+    "apps/website/public/audio/obsidian/shift-up-1.wav": {
+      "source": "546165",
+      "sha256": "17a0499324f9a8c754212a3e83c423373aa5ebd50043326eb11a03b9c82154f0"
+    },
+    "apps/website/public/audio/obsidian/shift-up-2.wav": {
+      "source": "546165",
+      "sha256": "263bb0348c8bdc8f4dd23b03c8dec668dcab1a7450ddb5c9af8cdbd4210ecd28"
+    },
+    "apps/website/public/audio/obsidian/shift-up-3.wav": {
+      "source": "546165",
+      "sha256": "7da8d8e4ec476f9d909ca516bc76e0be7b8d70711f211481e57dd0e993a9fd16"
+    },
+    "apps/website/public/audio/obsidian/shift-up-4.wav": {
+      "source": "546165",
+      "sha256": "b9a89a57776e4d22453e51a2aff8bc824dbadb10af2da5d41f6a6691779d42c0"
+    },
+    "apps/website/public/audio/obsidian/space-down-1.wav": {
+      "source": "546165",
+      "sha256": "7cd6e96851d973e7b6ad1b538dbe44c05c864912b32481ff71838cd2d1dbe34a"
+    },
+    "apps/website/public/audio/obsidian/space-down-2.wav": {
+      "source": "546165",
+      "sha256": "0651942528f4cea76da5109e39e2a219fd86dc092e9b0404b69d694969246d98"
+    },
+    "apps/website/public/audio/obsidian/space-down-3.wav": {
+      "source": "546165",
+      "sha256": "ba3dd3f64f19c402091a830618432760c300906dce974aee6605ff9836e2954e"
+    },
+    "apps/website/public/audio/obsidian/space-down-4.wav": {
+      "source": "546165",
+      "sha256": "74ff3c7430cba5dffed150b8b681860cdb972b78a8138e7a5067a980bf013bf5"
+    },
+    "apps/website/public/audio/obsidian/space-up-1.wav": {
+      "source": "546165",
+      "sha256": "59e83f91e644e05667c6c2cfec28fbcefa20c51e1fe4b6868535402687eea219"
+    },
+    "apps/website/public/audio/obsidian/space-up-2.wav": {
+      "source": "546165",
+      "sha256": "0c72f003b1ca9f99e5b26c68cba1115cc3412bff577d2884a73003d361322e76"
+    },
+    "apps/website/public/audio/obsidian/space-up-3.wav": {
+      "source": "546165",
+      "sha256": "1fcd57c0a73f39737051fa91d3d8ae8229cd73287fedb8aeb0b7d20bb7a90765"
+    },
+    "apps/website/public/audio/obsidian/space-up-4.wav": {
+      "source": "546165",
+      "sha256": "0acfedd2c2ca88d2bf6a6b0dcbef64c2d665bad6015c47100c0d81945d953de9"
+    },
+    "apps/website/public/audio/obsidian/tab-down-1.wav": {
+      "source": "546165",
+      "sha256": "7edab91241e8ecf6a597c7665620c6a187086df241ec2ee7b636c6a6998fe6a7"
+    },
+    "apps/website/public/audio/obsidian/tab-down-2.wav": {
+      "source": "546165",
+      "sha256": "9fd8cbe0e9949bb63e8b658e3c4461431b6d31f3051fc554a454f8a47d4816be"
+    },
+    "apps/website/public/audio/obsidian/tab-down-3.wav": {
+      "source": "546165",
+      "sha256": "ebca4abe8f2d2771b5811305411afed2a382fc75d62db003b003652bd97d78a1"
+    },
+    "apps/website/public/audio/obsidian/tab-down-4.wav": {
+      "source": "546165",
+      "sha256": "4a3dc6b5b9d6f1d63398ddf9193cc0d4ba528247cc11fadc54ec8fcd3ad7fefd"
+    },
+    "apps/website/public/audio/obsidian/tab-up-1.wav": {
+      "source": "546165",
+      "sha256": "dd6fb5b1e1f19986f07ce1ffe0a2292b99e3c0fcb1bc2c7116442bea9ad3a71b"
+    },
+    "apps/website/public/audio/obsidian/tab-up-2.wav": {
+      "source": "546165",
+      "sha256": "4805c48de483569de1daf203f281a86b8a7a88e689eaceae39f38ab72cd3d0c1"
+    },
+    "apps/website/public/audio/obsidian/tab-up-3.wav": {
+      "source": "546165",
+      "sha256": "242d7a68e8d28cfd892934fb9efd109bb71d7c68959bbf08ebf2b385bcc0e24d"
+    },
+    "apps/website/public/audio/obsidian/tab-up-4.wav": {
+      "source": "546165",
+      "sha256": "2c0bf9c9ee39dcbf762547f6e2fb7ed977e789fad177fb063e2a39ce5bfd7d6a"
+    },
+    "soundpacks/crystal/bank.ktb": {
+      "source": "546166",
+      "sha256": "8ebd7de5031c854056d783fb800a442214fe12f81167d94a5525027ab2492662"
+    },
+    "apps/website/public/audio/crystal/arrows-down-1.wav": {
+      "source": "546166",
+      "sha256": "17e9f99206ebb0013c1d7b46b28a350ef803070987bccec57e720477c5268dde"
+    },
+    "apps/website/public/audio/crystal/arrows-down-2.wav": {
+      "source": "546166",
+      "sha256": "dfb553558615872b4c48d15affc867f1c54da060df695e8b6577752fe44e5bf7"
+    },
+    "apps/website/public/audio/crystal/arrows-down-3.wav": {
+      "source": "546166",
+      "sha256": "a8ac05379b8f9b7dcc5678f6ec58fdffc991598421faee603ad8e9c7e1292fc8"
+    },
+    "apps/website/public/audio/crystal/arrows-down-4.wav": {
+      "source": "546166",
+      "sha256": "9ec34eae84614ec0b41a19a12c36894f69ba0ab99c9cb060cb5210e539476dae"
+    },
+    "apps/website/public/audio/crystal/arrows-up-1.wav": {
+      "source": "546166",
+      "sha256": "7da0d84de9fc88d8a95ea5f5436122780ecbc20136f45c1c77a5d6e1cb05e775"
+    },
+    "apps/website/public/audio/crystal/arrows-up-2.wav": {
+      "source": "546166",
+      "sha256": "cc015330c85c8a2690c24786553ab28ea826986ae6ccb11800c781ba06f0b15b"
+    },
+    "apps/website/public/audio/crystal/arrows-up-3.wav": {
+      "source": "546166",
+      "sha256": "7e55397b81d0bb131c78b11c5206c915cead28349e3891498952531f10833c27"
+    },
+    "apps/website/public/audio/crystal/arrows-up-4.wav": {
+      "source": "546166",
+      "sha256": "17b9f15a4455e5a98748f94e709eb57327af3b93f53478ebad7e7d46a20b50b1"
+    },
+    "apps/website/public/audio/crystal/backspace-down-1.wav": {
+      "source": "546166",
+      "sha256": "00095f3c6d8a186771a764b1bd07b0a42ee4c056232e9ecba900e78117b1be90"
+    },
+    "apps/website/public/audio/crystal/backspace-down-2.wav": {
+      "source": "546166",
+      "sha256": "e67f62d771ce6ddca22b7b43f8504960d6455dd5d9d0ae4a28c9f101f7200d0a"
+    },
+    "apps/website/public/audio/crystal/backspace-down-3.wav": {
+      "source": "546166",
+      "sha256": "6e738662dde93d0c06b9024f4205dcee80746a0c5bd928c4730066281f70a951"
+    },
+    "apps/website/public/audio/crystal/backspace-down-4.wav": {
+      "source": "546166",
+      "sha256": "b1d71677fc8811a9e901c11d0d4d1c5a07be63bd1a30dc6fddd1d66adb7da515"
+    },
+    "apps/website/public/audio/crystal/backspace-up-1.wav": {
+      "source": "546166",
+      "sha256": "73b28e7ef7db7f69dc0b875a809a56f07ed3c3e5b31682dc8164d23bbb469db7"
+    },
+    "apps/website/public/audio/crystal/backspace-up-2.wav": {
+      "source": "546166",
+      "sha256": "4a822e87404c0956a1ab7516951cab579245b45a6a306b0e350af6555c96f2e7"
+    },
+    "apps/website/public/audio/crystal/backspace-up-3.wav": {
+      "source": "546166",
+      "sha256": "6e2da724725eee69b57fcf4654a0327852289e062c7112858b21a22947f67678"
+    },
+    "apps/website/public/audio/crystal/backspace-up-4.wav": {
+      "source": "546166",
+      "sha256": "5cfead3cc09709f25fbfa5d9994b4c062e4836783ea7c113415c4e36439d6775"
+    },
+    "apps/website/public/audio/crystal/default-down-1.wav": {
+      "source": "546166",
+      "sha256": "ba223fe55d2abe2326edaeba739c43281d1d92f0250510841dfc19f3b49aa4c3"
+    },
+    "apps/website/public/audio/crystal/default-down-2.wav": {
+      "source": "546166",
+      "sha256": "762cef1312a6b25365c3411c1c88e2f0d1bda032312ebb19608cb44e6a9ae7f5"
+    },
+    "apps/website/public/audio/crystal/default-down-3.wav": {
+      "source": "546166",
+      "sha256": "8c7e4fb6aa1d77cdab717bbfbeed2c346046ce8b805d8bf5ebd854646392d4b5"
+    },
+    "apps/website/public/audio/crystal/default-down-4.wav": {
+      "source": "546166",
+      "sha256": "ffbec613726b444c836a2fab513e4042795747de195787e4ab84157e12ab2634"
+    },
+    "apps/website/public/audio/crystal/default-up-1.wav": {
+      "source": "546166",
+      "sha256": "5feb3520e09fb1ef9535b99e7f9b137c572d3f415273d5c7f722ac992328ab0a"
+    },
+    "apps/website/public/audio/crystal/default-up-2.wav": {
+      "source": "546166",
+      "sha256": "83a3c2755e320e04bc9c23712adc4d90eef2dd4f28ccd784ea661b24747e00e3"
+    },
+    "apps/website/public/audio/crystal/default-up-3.wav": {
+      "source": "546166",
+      "sha256": "6b98e8e8dce055f5eea02667101a3da78b253e578e79dd4deecdd4d69cfff394"
+    },
+    "apps/website/public/audio/crystal/default-up-4.wav": {
+      "source": "546166",
+      "sha256": "90984bbb7d95fbc120f0f2e80ac083ebe4b68944657c56a6fa9de72db520261d"
+    },
+    "apps/website/public/audio/crystal/enter-down-1.wav": {
+      "source": "546166",
+      "sha256": "5d00710f42d5438110982556af693fb75d177c5b6a0c17baaab9134594b12f5b"
+    },
+    "apps/website/public/audio/crystal/enter-down-2.wav": {
+      "source": "546166",
+      "sha256": "e77a483bfdec554e74f6645b9470e578cd151306098da720a813af14925c2a42"
+    },
+    "apps/website/public/audio/crystal/enter-down-3.wav": {
+      "source": "546166",
+      "sha256": "ee55688ba06a18f16888df1d4027e107db28e124bd4a1c16a66daf9955b5ddef"
+    },
+    "apps/website/public/audio/crystal/enter-down-4.wav": {
+      "source": "546166",
+      "sha256": "f6d64842c21cae602fb75858e5832a9afa7cacd1517e2561c914dd73586eb5a9"
+    },
+    "apps/website/public/audio/crystal/enter-up-1.wav": {
+      "source": "546166",
+      "sha256": "70feea6edc3979a7e37a0a3d2481b4ff7bca69e482eb9408849b9869445585cf"
+    },
+    "apps/website/public/audio/crystal/enter-up-2.wav": {
+      "source": "546166",
+      "sha256": "acf55373dd469a327c3632fbf36908023f50bc235324163b9d1f7e2d0378823b"
+    },
+    "apps/website/public/audio/crystal/enter-up-3.wav": {
+      "source": "546166",
+      "sha256": "85ae3abe0299e2c6a7fed251f40c6a955ec268404943a4aa8e7b67c83a860235"
+    },
+    "apps/website/public/audio/crystal/enter-up-4.wav": {
+      "source": "546166",
+      "sha256": "845dcca0cae127cdb52909524c86c9f4e950d20b937c7c1959a29a0e9b0b5147"
+    },
+    "apps/website/public/audio/crystal/escape-down-1.wav": {
+      "source": "546166",
+      "sha256": "03595635a97675eb2d4c8ea4c67b7d896eebcf02be5ca740c9ad5dd97dc9f789"
+    },
+    "apps/website/public/audio/crystal/escape-down-2.wav": {
+      "source": "546166",
+      "sha256": "1f87669da3c5ccc43a5b0065a5f430eaff0dc3428e32dc2ae26030646104e78e"
+    },
+    "apps/website/public/audio/crystal/escape-down-3.wav": {
+      "source": "546166",
+      "sha256": "4c7630ef5912160ec7cdfac7fee3ce77c88a1cd4ef16a1db73542487f8194755"
+    },
+    "apps/website/public/audio/crystal/escape-down-4.wav": {
+      "source": "546166",
+      "sha256": "2fb8742bd576822ebd2047376b26e1d4f1506cc9b9ccd0b81940de4f1a84cae4"
+    },
+    "apps/website/public/audio/crystal/escape-up-1.wav": {
+      "source": "546166",
+      "sha256": "98754e6bba29560083dc77c9db360c6ea871de0b66314d91903bf0c4a9e5e200"
+    },
+    "apps/website/public/audio/crystal/escape-up-2.wav": {
+      "source": "546166",
+      "sha256": "4734d8a6e850080086a4b43e9b795af2e0e7df8c335a938b43428f1739d267eb"
+    },
+    "apps/website/public/audio/crystal/escape-up-3.wav": {
+      "source": "546166",
+      "sha256": "3bf0dd3d6386206f8ec39c1f7c9465d1e2fd0b4c9aba742cd62217f18c720e15"
+    },
+    "apps/website/public/audio/crystal/escape-up-4.wav": {
+      "source": "546166",
+      "sha256": "3cfe1b895f2ff543251592100243cbde5e94a66c7db65a1abebd1b8c0ca38509"
+    },
+    "apps/website/public/audio/crystal/function-down-1.wav": {
+      "source": "546166",
+      "sha256": "ef057968c2f1106cafe912cb39da86a017c1652534f3894e51073d83bf9f9206"
+    },
+    "apps/website/public/audio/crystal/function-down-2.wav": {
+      "source": "546166",
+      "sha256": "92d8c6b6f2d745d47c772e822274973ac039c81b97e433eed702e07176be3f04"
+    },
+    "apps/website/public/audio/crystal/function-down-3.wav": {
+      "source": "546166",
+      "sha256": "172c2b44913fe78ad950cf0ec58fb5898bc0cf2347b2dbc2cdfc87662512e9ea"
+    },
+    "apps/website/public/audio/crystal/function-down-4.wav": {
+      "source": "546166",
+      "sha256": "d17e12199ab8d7aeccc2bbaa307dd3b628147d7c1ffa2beb522ac6de655e47ab"
+    },
+    "apps/website/public/audio/crystal/function-up-1.wav": {
+      "source": "546166",
+      "sha256": "d9614ae80fd33373d3b912113418a1a0abd6aeaeb453bf05e908274f0dd42e75"
+    },
+    "apps/website/public/audio/crystal/function-up-2.wav": {
+      "source": "546166",
+      "sha256": "8f27234b49b4fceacbc107b03b193e8d56b719a452263b8606f0d3b899b9ea78"
+    },
+    "apps/website/public/audio/crystal/function-up-3.wav": {
+      "source": "546166",
+      "sha256": "e6f41d939513e6d228ec392466ea668870b20f42b59ca985f86c948c95ce6634"
+    },
+    "apps/website/public/audio/crystal/function-up-4.wav": {
+      "source": "546166",
+      "sha256": "8896b84d546ff022519e931c8884a55fb800775aafafea1102f29ccd3387345b"
+    },
+    "apps/website/public/audio/crystal/shift-down-1.wav": {
+      "source": "546166",
+      "sha256": "c22bd14ca22e66c619bfed60d803712d5444a490ccc0be5809598f4ada736174"
+    },
+    "apps/website/public/audio/crystal/shift-down-2.wav": {
+      "source": "546166",
+      "sha256": "3d9e93cc447d6b757c49d40c2b46719be9bee5366961343ee913ddece9b5a32d"
+    },
+    "apps/website/public/audio/crystal/shift-down-3.wav": {
+      "source": "546166",
+      "sha256": "4d7be7b45d258be5a57ecac1352446430dd1b839b6512b2f8cdeda14c4e1433f"
+    },
+    "apps/website/public/audio/crystal/shift-down-4.wav": {
+      "source": "546166",
+      "sha256": "4a45689c8669c03deaffe1bf2e4bf24845a43457208063eb5b5e257f67f9f054"
+    },
+    "apps/website/public/audio/crystal/shift-up-1.wav": {
+      "source": "546166",
+      "sha256": "2e70acec04d0037cea4180358879260f7cdfb719b29fb370a2a24bb50035427c"
+    },
+    "apps/website/public/audio/crystal/shift-up-2.wav": {
+      "source": "546166",
+      "sha256": "8f11d77b65990c90eb090c94e3bc99738661851b4b88bdbc6dbf6c00e13ec6b1"
+    },
+    "apps/website/public/audio/crystal/shift-up-3.wav": {
+      "source": "546166",
+      "sha256": "a6b715ec498dd2473775f4c6a7aac800aef1a489d537f690d3c65be6debeb958"
+    },
+    "apps/website/public/audio/crystal/shift-up-4.wav": {
+      "source": "546166",
+      "sha256": "a24f0c76c1967beb3653d197473f01057405a85f28315eb2065d02e8c0bc247f"
+    },
+    "apps/website/public/audio/crystal/space-down-1.wav": {
+      "source": "546166",
+      "sha256": "a93aa547045a7fe1bce6a34fd0e93c901efd1dc5afc8e297fa5800a17af35b8a"
+    },
+    "apps/website/public/audio/crystal/space-down-2.wav": {
+      "source": "546166",
+      "sha256": "a1c5b7e815d043eb57e25fbbaac47b34428d400e618b34d7a5183f97bab44b70"
+    },
+    "apps/website/public/audio/crystal/space-down-3.wav": {
+      "source": "546166",
+      "sha256": "b6af11ff88861ed9f7a25eb510f4ff4678c11e3c3126cb65461aad99e4449e89"
+    },
+    "apps/website/public/audio/crystal/space-down-4.wav": {
+      "source": "546166",
+      "sha256": "044fce337c04c3448ed904a108875a7a7fd3e6a86e95e026058e07e6036515c3"
+    },
+    "apps/website/public/audio/crystal/space-up-1.wav": {
+      "source": "546166",
+      "sha256": "255a43c99e1c93b882b418c23616a236fb3a758630ac6e6ed118114867b94dba"
+    },
+    "apps/website/public/audio/crystal/space-up-2.wav": {
+      "source": "546166",
+      "sha256": "3f355c1d53b710d1f214ba35d0f288e7000e152b0e94e7487513ea55db525efb"
+    },
+    "apps/website/public/audio/crystal/space-up-3.wav": {
+      "source": "546166",
+      "sha256": "647213f54ea71f356106af2ae55e78f6e7ee7c09a84fdb5d19f77c5163fd34fa"
+    },
+    "apps/website/public/audio/crystal/space-up-4.wav": {
+      "source": "546166",
+      "sha256": "39a9b1ead3156969fd1bcddaac4b4313709423d4376f6b09f3ed22eff307cdf2"
+    },
+    "apps/website/public/audio/crystal/tab-down-1.wav": {
+      "source": "546166",
+      "sha256": "f5ac12ec970a0f8330c126adccaf437ba1c8be2d0c06c987f4378ad2ac2620d9"
+    },
+    "apps/website/public/audio/crystal/tab-down-2.wav": {
+      "source": "546166",
+      "sha256": "b83730badbbdfb3ac67c7b420fa5ab2707bf6ba9d816d91f2d72601d28f81eec"
+    },
+    "apps/website/public/audio/crystal/tab-down-3.wav": {
+      "source": "546166",
+      "sha256": "2614caf425c8e28117fec3b7c60d1887a1a063620fcfab7313273cea35a01c10"
+    },
+    "apps/website/public/audio/crystal/tab-down-4.wav": {
+      "source": "546166",
+      "sha256": "adbf0885220f05c560bcc0ac4ae5f687b0e01138dfffaae4dd8617c323538001"
+    },
+    "apps/website/public/audio/crystal/tab-up-1.wav": {
+      "source": "546166",
+      "sha256": "67205fd4433f54ff3e4cb14f95981c6eaff6494d6fc04aacd456c071e54daf08"
+    },
+    "apps/website/public/audio/crystal/tab-up-2.wav": {
+      "source": "546166",
+      "sha256": "532dc7d38e8c72e73ad0ecb3ecf402dd3472c0832649decbefe3b5251d49d52e"
+    },
+    "apps/website/public/audio/crystal/tab-up-3.wav": {
+      "source": "546166",
+      "sha256": "684a5bd2fd5a9faf047c0d6f43689b99e427d6ef7c73e5465eab19ca334c47a4"
+    },
+    "apps/website/public/audio/crystal/tab-up-4.wav": {
+      "source": "546166",
+      "sha256": "27eea7137f48415b5dbf1d9624a57322d6cb5b53ff633cff5ee232151cb0d7e7"
+    },
+    "soundpacks/midnight/bank.ktb": {
+      "source": "546165",
+      "sha256": "8bf340172f98eccf81bb0303ffa36df1c8658d17ad61d068a50f6420738ce0bd"
+    },
+    "apps/website/public/audio/midnight/arrows-down-1.wav": {
+      "source": "546165",
+      "sha256": "f7014055750bf370ccd30dec694b39f94e628a023ff91d06687111c34f21fcef"
+    },
+    "apps/website/public/audio/midnight/arrows-down-2.wav": {
+      "source": "546165",
+      "sha256": "2d3cbc4b9c8e0f4aae5438d04dc2e04bfce7af197743177a9686dac3be5aa034"
+    },
+    "apps/website/public/audio/midnight/arrows-down-3.wav": {
+      "source": "546165",
+      "sha256": "4765d3862929c3bdf7e728a9c1772e6cc079912278dc32867d1e8d500f46f5f3"
+    },
+    "apps/website/public/audio/midnight/arrows-down-4.wav": {
+      "source": "546165",
+      "sha256": "8990a541ba8e77906960744b70a2da945303610ade8fedb3853677b283e6336f"
+    },
+    "apps/website/public/audio/midnight/arrows-up-1.wav": {
+      "source": "546165",
+      "sha256": "6c2bd9cf153a8ca7d9f376b8495d4f7d64dac5c9eecb7b62efa66e79bcab8ade"
+    },
+    "apps/website/public/audio/midnight/arrows-up-2.wav": {
+      "source": "546165",
+      "sha256": "46bd1a851dc72eb7189bf2405f095b4178ce832bf54ee887503450ca8899c36a"
+    },
+    "apps/website/public/audio/midnight/arrows-up-3.wav": {
+      "source": "546165",
+      "sha256": "43c7c85d1763e58f56eea7ca757d56a6409071d9f585279c66479299f5a74b21"
+    },
+    "apps/website/public/audio/midnight/arrows-up-4.wav": {
+      "source": "546165",
+      "sha256": "1e65926b6d0af5a7413be1bb5d511c3d1d82bfed6b6d85129e4a3cac573cae5a"
+    },
+    "apps/website/public/audio/midnight/backspace-down-1.wav": {
+      "source": "546165",
+      "sha256": "33e698653a902a94b6e93f11cc0947ce018f2c6d612d28b86f30ac78a3805c15"
+    },
+    "apps/website/public/audio/midnight/backspace-down-2.wav": {
+      "source": "546165",
+      "sha256": "d2973fd0f5d200c27734e40caa2446274b3b202899587309e85438114b9ea1b1"
+    },
+    "apps/website/public/audio/midnight/backspace-down-3.wav": {
+      "source": "546165",
+      "sha256": "9275cd46ff417467d88d922cc05928ba0e4c112876cca5ad0685ae5cfe0a6de1"
+    },
+    "apps/website/public/audio/midnight/backspace-down-4.wav": {
+      "source": "546165",
+      "sha256": "38e5d010ae5c5493d7827a946f3ae38b7d734449445107b5e4cbe0a56ec3aad3"
+    },
+    "apps/website/public/audio/midnight/backspace-up-1.wav": {
+      "source": "546165",
+      "sha256": "15b1af52fb5435dd4ad806430eed1bb046f62b197ff2380bcf5aea13540a2a61"
+    },
+    "apps/website/public/audio/midnight/backspace-up-2.wav": {
+      "source": "546165",
+      "sha256": "7f2737f4d6d46d0f42f51751b89f01e6286bf7557f49832f18d88973e0fd9f4d"
+    },
+    "apps/website/public/audio/midnight/backspace-up-3.wav": {
+      "source": "546165",
+      "sha256": "43fb400839f47ee6c3d85b0c301db777e3c76e92fbcb27ab3892958608182e72"
+    },
+    "apps/website/public/audio/midnight/backspace-up-4.wav": {
+      "source": "546165",
+      "sha256": "ac18aa109a369fc69182a29b6fd83bae3fea63dc4f634156270c6161bd5b5fde"
+    },
+    "apps/website/public/audio/midnight/default-down-1.wav": {
+      "source": "546165",
+      "sha256": "bac95783e572029d19d79c2b3cf237acbbb72f6ffb0cf48fec89a916c5d6ed03"
+    },
+    "apps/website/public/audio/midnight/default-down-2.wav": {
+      "source": "546165",
+      "sha256": "9554a0f0aee7d93ac5a19bde21b24e068115bc72415441296616e326c8b0f961"
+    },
+    "apps/website/public/audio/midnight/default-down-3.wav": {
+      "source": "546165",
+      "sha256": "04297f00b40cef540a17acfc5cb89be8137db0ee323769322ddf4c7f3c36723c"
+    },
+    "apps/website/public/audio/midnight/default-down-4.wav": {
+      "source": "546165",
+      "sha256": "ffb23e9dc006e3c0f1dae98d5e1a8a2602a1860a8591bf4b2ffa60610d50fc47"
+    },
+    "apps/website/public/audio/midnight/default-up-1.wav": {
+      "source": "546165",
+      "sha256": "cf86220e0e6126ee356c1f9e967642829291d6588951c2e18e3b60e96fd33a4a"
+    },
+    "apps/website/public/audio/midnight/default-up-2.wav": {
+      "source": "546165",
+      "sha256": "ee9abc10c22c46a0d84aa8da8b8caa9b0ac57d1cd95cdb371debb742d7a84b4f"
+    },
+    "apps/website/public/audio/midnight/default-up-3.wav": {
+      "source": "546165",
+      "sha256": "dd25684ec514657c357972ec84382b287ae20782548c316485cf4861cdc094f8"
+    },
+    "apps/website/public/audio/midnight/default-up-4.wav": {
+      "source": "546165",
+      "sha256": "7086eb0e2ca4c2e639f1dcacddcf92df339124e9d2252dea716a9a6ffa4809d8"
+    },
+    "apps/website/public/audio/midnight/enter-down-1.wav": {
+      "source": "546165",
+      "sha256": "eb7d7003d8cde935f97c97ba1e46cab8de8bc26a594199a9f433eab5d606201b"
+    },
+    "apps/website/public/audio/midnight/enter-down-2.wav": {
+      "source": "546165",
+      "sha256": "e43ea538253f0ceb0ee47d137d58f40c2d5be4b50760cdf5446b5834f3d5b06d"
+    },
+    "apps/website/public/audio/midnight/enter-down-3.wav": {
+      "source": "546165",
+      "sha256": "e49316bfa25ddd32189969458d0c3d2c80885f8e60901f2d72299fb61d14f206"
+    },
+    "apps/website/public/audio/midnight/enter-down-4.wav": {
+      "source": "546165",
+      "sha256": "092cb389a0ed40b05b15fa0ff14339ef2defe6903be94d2996a13c6af0e8e893"
+    },
+    "apps/website/public/audio/midnight/enter-up-1.wav": {
+      "source": "546165",
+      "sha256": "863e1be7242fd4142786242d209f2ee5df44eb110410432f0827fd4c64dc0a00"
+    },
+    "apps/website/public/audio/midnight/enter-up-2.wav": {
+      "source": "546165",
+      "sha256": "a9e8c410a9ed0e7252b77d787ec1741272659ae30c6a123de2ec71a8b0c5bf99"
+    },
+    "apps/website/public/audio/midnight/enter-up-3.wav": {
+      "source": "546165",
+      "sha256": "7104aeadaf43338b7ad9b932754cbcb8fd4e48da9dd9c2e86950cc54ac2504b6"
+    },
+    "apps/website/public/audio/midnight/enter-up-4.wav": {
+      "source": "546165",
+      "sha256": "fa526d69c1438735b052c2edc37ec767bfd935296ca594ec5bdb19a6598ce4e1"
+    },
+    "apps/website/public/audio/midnight/escape-down-1.wav": {
+      "source": "546165",
+      "sha256": "b4513ef5fb346000009f8766391dc5a9132838429a1ccd4bf94525a4f01f3852"
+    },
+    "apps/website/public/audio/midnight/escape-down-2.wav": {
+      "source": "546165",
+      "sha256": "d7242a859a0268a6cb36a44539030bf64d80f6f467dc1f570af89fc04ca9e0f8"
+    },
+    "apps/website/public/audio/midnight/escape-down-3.wav": {
+      "source": "546165",
+      "sha256": "99598064e41810d9a003c6d9544af2c7a2674f8d3a171223ef31555587de015b"
+    },
+    "apps/website/public/audio/midnight/escape-down-4.wav": {
+      "source": "546165",
+      "sha256": "89c3b73e16f88494ac98f85d32bc037f1f9b818da134e010aa2972d160f4e5be"
+    },
+    "apps/website/public/audio/midnight/escape-up-1.wav": {
+      "source": "546165",
+      "sha256": "90e83da0dd6af1d42bed785b294b566c7095eab16fd9b3385b75a5f7e7a93d95"
+    },
+    "apps/website/public/audio/midnight/escape-up-2.wav": {
+      "source": "546165",
+      "sha256": "e57b22bd7fc6ea5fe178ba8883547e9f854caca555dcdd9fc6040f255997d7d9"
+    },
+    "apps/website/public/audio/midnight/escape-up-3.wav": {
+      "source": "546165",
+      "sha256": "7c77e3d1f1483a5eb6effc4ee69c7c2122b50a9dd8e1671ac25acd17234743ed"
+    },
+    "apps/website/public/audio/midnight/escape-up-4.wav": {
+      "source": "546165",
+      "sha256": "7e466e888d37790e36211b059f673013e9af709dc0f7f2e1cd3c355062584e3e"
+    },
+    "apps/website/public/audio/midnight/function-down-1.wav": {
+      "source": "546165",
+      "sha256": "c367c4b67d923101fc495d7f6e686cf5a44f62116a0faa417ebdc36cf74a1158"
+    },
+    "apps/website/public/audio/midnight/function-down-2.wav": {
+      "source": "546165",
+      "sha256": "1cfb73b1617df09e093ce7c95d4d671b8ddcf7dd47fcb201a7d4a64f7213f195"
+    },
+    "apps/website/public/audio/midnight/function-down-3.wav": {
+      "source": "546165",
+      "sha256": "2ca3d62757191b155ce01efeb350dac8f57a61776dadde2ae2c1fabb3c27790c"
+    },
+    "apps/website/public/audio/midnight/function-down-4.wav": {
+      "source": "546165",
+      "sha256": "f46240f2bcd02e88064d1b0e2aef79b80351b1ca191fdc5a41d9d83644efe4e5"
+    },
+    "apps/website/public/audio/midnight/function-up-1.wav": {
+      "source": "546165",
+      "sha256": "d7d7e607cd95721fa60df148f78a6421565c4372b2442ac1e010f46ceccd9d16"
+    },
+    "apps/website/public/audio/midnight/function-up-2.wav": {
+      "source": "546165",
+      "sha256": "b8d8f8f11ce5cabe4fbb903484d45d620aa187acab49e053e322e92fcedf15e9"
+    },
+    "apps/website/public/audio/midnight/function-up-3.wav": {
+      "source": "546165",
+      "sha256": "830ceaf0a9202e11e9b74031a74eb8267160f0fc161b02d28fdc473233d4f603"
+    },
+    "apps/website/public/audio/midnight/function-up-4.wav": {
+      "source": "546165",
+      "sha256": "f22ffa23b947503359f9fb356bdfef153932a3aedf71a8709f91f3f328fba1b3"
+    },
+    "apps/website/public/audio/midnight/shift-down-1.wav": {
+      "source": "546165",
+      "sha256": "5d293dd2dc939a9b40b1311a33376355cd5b369357c598a8524ae3e129d718ba"
+    },
+    "apps/website/public/audio/midnight/shift-down-2.wav": {
+      "source": "546165",
+      "sha256": "f469fff1639b0732c34f95afd4b60dfde8e3afd26045d04099efae0f027a0615"
+    },
+    "apps/website/public/audio/midnight/shift-down-3.wav": {
+      "source": "546165",
+      "sha256": "7f6dda4c139974b6652aee812f8e090e4441e189bab4dc283bd7ae38be5bdb81"
+    },
+    "apps/website/public/audio/midnight/shift-down-4.wav": {
+      "source": "546165",
+      "sha256": "9ea908566daa1a663550f5fdc5235d45d79d9ba1733729f0400060562f7aa083"
+    },
+    "apps/website/public/audio/midnight/shift-up-1.wav": {
+      "source": "546165",
+      "sha256": "9e27607b8e4d26ad1e46c4e753376599b6782738b2a67cadb0b446825be7a676"
+    },
+    "apps/website/public/audio/midnight/shift-up-2.wav": {
+      "source": "546165",
+      "sha256": "3fd2d786e831042791495378141bdc9b97bf9f0c0739616104339976d22d544e"
+    },
+    "apps/website/public/audio/midnight/shift-up-3.wav": {
+      "source": "546165",
+      "sha256": "56f0b365fd87d39a3621a1aba571b63f3db70754737736e7b38df62e4787c58b"
+    },
+    "apps/website/public/audio/midnight/shift-up-4.wav": {
+      "source": "546165",
+      "sha256": "42bf8e29c61c45fffa90593adca4afeffe800251d87e272ec441c3cf6ce51593"
+    },
+    "apps/website/public/audio/midnight/space-down-1.wav": {
+      "source": "546165",
+      "sha256": "15cf80bcfc320821b84bf7798a65b7ced3cff1d2bb822c7d5f92bbe90040d07c"
+    },
+    "apps/website/public/audio/midnight/space-down-2.wav": {
+      "source": "546165",
+      "sha256": "5bf63e08a29fc7532e7f71ccb86515fb981e6ee6f1c8de77b5bd023620663823"
+    },
+    "apps/website/public/audio/midnight/space-down-3.wav": {
+      "source": "546165",
+      "sha256": "792a1821e1abdb5062a6a832c8df2dcae9920d1180b10615527ce01975a2b14a"
+    },
+    "apps/website/public/audio/midnight/space-down-4.wav": {
+      "source": "546165",
+      "sha256": "9fbb44892c58f39a154061f0b3503ca441d98ade8534f73a3423de3381793006"
+    },
+    "apps/website/public/audio/midnight/space-up-1.wav": {
+      "source": "546165",
+      "sha256": "3e8a93466f1f4b5cfb207244650660a1af788e084b4877a0f22b2b1407f79d35"
+    },
+    "apps/website/public/audio/midnight/space-up-2.wav": {
+      "source": "546165",
+      "sha256": "1f4ba5683c9eaa149b27fd502be54c70a935681314295ec10df87d078aa6c50f"
+    },
+    "apps/website/public/audio/midnight/space-up-3.wav": {
+      "source": "546165",
+      "sha256": "c2d10a079e3c695e013cf4261ddd6d97a4b308465c76acee47acfca51e960b5d"
+    },
+    "apps/website/public/audio/midnight/space-up-4.wav": {
+      "source": "546165",
+      "sha256": "a9e5586061a9da858ef1241e979694a1223ce8e285aea85cff0058a6e2932591"
+    },
+    "apps/website/public/audio/midnight/tab-down-1.wav": {
+      "source": "546165",
+      "sha256": "5d47d61d060f9bf6c3b1d06a4a33c5cd583dcbee1dac7f766d3f56458ffc4b33"
+    },
+    "apps/website/public/audio/midnight/tab-down-2.wav": {
+      "source": "546165",
+      "sha256": "318d5b5a042d448a7b38ff9333357007d570d8ba51ad07834d4491b9f67ef86f"
+    },
+    "apps/website/public/audio/midnight/tab-down-3.wav": {
+      "source": "546165",
+      "sha256": "5683174f15d44a5e80262ab44b0a10e551dd1814e12bc1955fb48bad5fab3b0c"
+    },
+    "apps/website/public/audio/midnight/tab-down-4.wav": {
+      "source": "546165",
+      "sha256": "e0f5f8d0c7cf7a5c5ba286ac6c9ad1de1e1b2e2cd13e53fc1008bd0f38baa0e2"
+    },
+    "apps/website/public/audio/midnight/tab-up-1.wav": {
+      "source": "546165",
+      "sha256": "446c91bfc770d16c2a182542cdf7f171477e51a9a3cf2a4e2b7b59f10f031ff4"
+    },
+    "apps/website/public/audio/midnight/tab-up-2.wav": {
+      "source": "546165",
+      "sha256": "8e5fe1aab3de835a69fdfa1351575f830ae62e24e9681ccbf733f89b153e123a"
+    },
+    "apps/website/public/audio/midnight/tab-up-3.wav": {
+      "source": "546165",
+      "sha256": "39bd6e20d8594e72c18e83153125d50de2b4f4ca6e55dc34ad3dee4f82e8bb8f"
+    },
+    "apps/website/public/audio/midnight/tab-up-4.wav": {
+      "source": "546165",
+      "sha256": "82d3c97f806dc5921ca61af2ef2bd486cd07a28179ef97b752e0500b8fae7d93"
+    },
+    "soundpacks/black-abs/bank.ktb": {
+      "source": "499773",
+      "sha256": "1b827ae182e9e9c34b3319a2ebba44412f0a5dc48b021a5b33bec21684fd45dc"
+    },
+    "apps/website/public/audio/black-abs/arrows-down-1.wav": {
+      "source": "499773",
+      "sha256": "91565d4561719c8a01ffd6ad90f292165de7af6293972ef6ce6928cc4dd09ba2"
+    },
+    "apps/website/public/audio/black-abs/arrows-down-2.wav": {
+      "source": "499773",
+      "sha256": "46ab50c9dc2890339327cbef593a2ea372ed6c760cfbbd71ce716821f4b41e53"
+    },
+    "apps/website/public/audio/black-abs/arrows-down-3.wav": {
+      "source": "499773",
+      "sha256": "826a318e5c25d80a9838fde7ff4c711f8ccf31d89c28d5023581b945b443ce1e"
+    },
+    "apps/website/public/audio/black-abs/arrows-down-4.wav": {
+      "source": "499773",
+      "sha256": "b2eed96473c3aaa65555ddf802c202b597fc276fabc6f127ecbbb565b728b079"
+    },
+    "apps/website/public/audio/black-abs/arrows-up-1.wav": {
+      "source": "499773",
+      "sha256": "0849e51dba734307b21e66fa42ab826a8155ddfc079419e980fe9a243f32fa9a"
+    },
+    "apps/website/public/audio/black-abs/arrows-up-2.wav": {
+      "source": "499773",
+      "sha256": "c2a961ac838deab977fc006eea76dde700d02b0a445cf69691ce98a0c5886eb6"
+    },
+    "apps/website/public/audio/black-abs/arrows-up-3.wav": {
+      "source": "499773",
+      "sha256": "ce558d081d99ce499e9d5cf107f9d25000dda78f24a0a566b7f8776be52ab0ea"
+    },
+    "apps/website/public/audio/black-abs/arrows-up-4.wav": {
+      "source": "499773",
+      "sha256": "9eaaf1de6ba56852575963303b4be381d6f4302b5d9afd741ec7e2d5b9ba2bd2"
+    },
+    "apps/website/public/audio/black-abs/backspace-down-1.wav": {
+      "source": "499773",
+      "sha256": "1269555761c22fff35cc4815feaa7384ff178f0119552048cd001e556cd73c54"
+    },
+    "apps/website/public/audio/black-abs/backspace-down-2.wav": {
+      "source": "499773",
+      "sha256": "f10f340985860f43a04560207e487ad1ffb922c8f99a0dd45e395d2fe5b6953e"
+    },
+    "apps/website/public/audio/black-abs/backspace-down-3.wav": {
+      "source": "499773",
+      "sha256": "335ec7a6840d47ed32a3085e74bf9b00e344f8fbd0f27b9b3b251afdacb2bf0d"
+    },
+    "apps/website/public/audio/black-abs/backspace-down-4.wav": {
+      "source": "499773",
+      "sha256": "e4c262ff9af355ac3da71a64e3d3cdfdfdc34e6e0d9434cb136f110bf56d9e5e"
+    },
+    "apps/website/public/audio/black-abs/backspace-up-1.wav": {
+      "source": "499773",
+      "sha256": "e845e71d7661a37f3ab479453ba975276be5f19beb2425b8c8907d21f03778ce"
+    },
+    "apps/website/public/audio/black-abs/backspace-up-2.wav": {
+      "source": "499773",
+      "sha256": "f8ded69c8a586ccdabda43535c9031834f8078f37cdde5ef90416f2d5346a1f5"
+    },
+    "apps/website/public/audio/black-abs/backspace-up-3.wav": {
+      "source": "499773",
+      "sha256": "6c45e31344a77d051ef6c9009f87fea11fc6edd03ced8847ba7332a24afac917"
+    },
+    "apps/website/public/audio/black-abs/backspace-up-4.wav": {
+      "source": "499773",
+      "sha256": "02c5d9ba03557a87e7fc28c0d36b604b9fa538961cf7994853ce56fd7ca6ab44"
+    },
+    "apps/website/public/audio/black-abs/default-down-1.wav": {
+      "source": "499773",
+      "sha256": "3c05386b5547df7de70f24d242f5a8b80efe111dc070e772861f077435046a8a"
+    },
+    "apps/website/public/audio/black-abs/default-down-2.wav": {
+      "source": "499773",
+      "sha256": "0a87ba6fe98c57a38584251bd80f7d062eff8b12f229e1df6547c856e76d6210"
+    },
+    "apps/website/public/audio/black-abs/default-down-3.wav": {
+      "source": "499773",
+      "sha256": "25422c7f562fe78a4f6e3c90d94cc53708a39d43b5070714c594bb6dd2e9e651"
+    },
+    "apps/website/public/audio/black-abs/default-down-4.wav": {
+      "source": "499773",
+      "sha256": "d313ed750f8da636625ffbfe4efe5459b93d1557f1fa04623e3978597c797bef"
+    },
+    "apps/website/public/audio/black-abs/default-up-1.wav": {
+      "source": "499773",
+      "sha256": "14db0e832d7f8bf0491e52be7b9ee61760200317986a8318d0044780cc45890d"
+    },
+    "apps/website/public/audio/black-abs/default-up-2.wav": {
+      "source": "499773",
+      "sha256": "bada0c9513c7d8583b6a7f91f0c2b39ad5b85226c84fea4811bb7891c789d4ff"
+    },
+    "apps/website/public/audio/black-abs/default-up-3.wav": {
+      "source": "499773",
+      "sha256": "197a630b4a7c8f609c44b05142ff0f58fd18955d7f183b2911e270e00523fc21"
+    },
+    "apps/website/public/audio/black-abs/default-up-4.wav": {
+      "source": "499773",
+      "sha256": "efbe1dea8b1889561f9c084d0d28e7344278113914fe15f8459167afab549583"
+    },
+    "apps/website/public/audio/black-abs/enter-down-1.wav": {
+      "source": "499773",
+      "sha256": "f8109ab9ab778f7e4185d94b7a45980830cbc79e42ebc647f08771aeacb53c86"
+    },
+    "apps/website/public/audio/black-abs/enter-down-2.wav": {
+      "source": "499773",
+      "sha256": "9930b67d7bc9cfc64588e58ab2924f825e288e0258c6e57f0bfbbd216480cb0e"
+    },
+    "apps/website/public/audio/black-abs/enter-down-3.wav": {
+      "source": "499773",
+      "sha256": "3185314d1dc97d3ac534145e68fb121f8a27d21061777b46374517f75b82d47f"
+    },
+    "apps/website/public/audio/black-abs/enter-down-4.wav": {
+      "source": "499773",
+      "sha256": "2f4a039923647baeec203b78ac05d7ef0597073984175f29ba28cfeb57fe7694"
+    },
+    "apps/website/public/audio/black-abs/enter-up-1.wav": {
+      "source": "499773",
+      "sha256": "caa21882043e2c235f1a756362ff09c39cf730665ff8a3e275af713333a1e3b8"
+    },
+    "apps/website/public/audio/black-abs/enter-up-2.wav": {
+      "source": "499773",
+      "sha256": "135c211271f467f3a15bca8de3b01f255456ce6943d96d47499781fea86a78ed"
+    },
+    "apps/website/public/audio/black-abs/enter-up-3.wav": {
+      "source": "499773",
+      "sha256": "0cfb57d0f5f3735c2a6fac5c47598455fd8b075ca964fd75b0f2a40b4c0d3e64"
+    },
+    "apps/website/public/audio/black-abs/enter-up-4.wav": {
+      "source": "499773",
+      "sha256": "d92da50df4a8c732913596dcecf7d818bad2455f54a237da26d8477e6edde335"
+    },
+    "apps/website/public/audio/black-abs/escape-down-1.wav": {
+      "source": "499773",
+      "sha256": "b07f20905c5dce5996bd172dc92746093ac0b21668b229338e15685ae33d49db"
+    },
+    "apps/website/public/audio/black-abs/escape-down-2.wav": {
+      "source": "499773",
+      "sha256": "a0659936c099258e5554a96a5e737925980faa078c094be99e2756fa598f5b5a"
+    },
+    "apps/website/public/audio/black-abs/escape-down-3.wav": {
+      "source": "499773",
+      "sha256": "67d382013800d58208648dd31dc48267fb4d05880fd2f1d0968e924afaf45a3b"
+    },
+    "apps/website/public/audio/black-abs/escape-down-4.wav": {
+      "source": "499773",
+      "sha256": "3e50356fa17399355d9cb8bb5e26eb3986ee24be2066db5784a4e6dc4abd2fa0"
+    },
+    "apps/website/public/audio/black-abs/escape-up-1.wav": {
+      "source": "499773",
+      "sha256": "573e14615fad54544c37894dcdac2b1c484ca18a090d659d5001606fb8ceb620"
+    },
+    "apps/website/public/audio/black-abs/escape-up-2.wav": {
+      "source": "499773",
+      "sha256": "cdb0e1332286d148dd61d51d3eec54a1a8f0d91950450178b9c88da5bd6327ee"
+    },
+    "apps/website/public/audio/black-abs/escape-up-3.wav": {
+      "source": "499773",
+      "sha256": "d8842436d4da52321b9c5eea0cff2ec93e502fcd8d5535a562a1cc9efc28fcfb"
+    },
+    "apps/website/public/audio/black-abs/escape-up-4.wav": {
+      "source": "499773",
+      "sha256": "30b8be8f6bba9143b99c5b70610522ce09170f85f7e247b499a32392d9441144"
+    },
+    "apps/website/public/audio/black-abs/function-down-1.wav": {
+      "source": "499773",
+      "sha256": "70cf99b1e0d8a65be7384f8bf698ba1f4e05d2f635ce3256cd38837389f3e9e6"
+    },
+    "apps/website/public/audio/black-abs/function-down-2.wav": {
+      "source": "499773",
+      "sha256": "8781699335c84dab58840ac880d53ce70f55697df80d118415f8383d31ee86cf"
+    },
+    "apps/website/public/audio/black-abs/function-down-3.wav": {
+      "source": "499773",
+      "sha256": "0c255de53c0fde6b9404f5489c97f15003793588891412ad46795c10a4ccd11d"
+    },
+    "apps/website/public/audio/black-abs/function-down-4.wav": {
+      "source": "499773",
+      "sha256": "1ef177d5704092c07b831c52fe89b995e449bc5f00c59cce016e8daf842b6481"
+    },
+    "apps/website/public/audio/black-abs/function-up-1.wav": {
+      "source": "499773",
+      "sha256": "ef94ff5d022383f62d5a3fa3c796ce099269f8df68b32318b12a08169dc137f5"
+    },
+    "apps/website/public/audio/black-abs/function-up-2.wav": {
+      "source": "499773",
+      "sha256": "8b5275805b901a83124a55f444d8a9a3d9e7f57a70ef74473cbfc1a44a92f8ab"
+    },
+    "apps/website/public/audio/black-abs/function-up-3.wav": {
+      "source": "499773",
+      "sha256": "bc961f25a23fc6d215ff606d1f6a61e10b9abd618622e606363fc58521a6acef"
+    },
+    "apps/website/public/audio/black-abs/function-up-4.wav": {
+      "source": "499773",
+      "sha256": "f82162c4659f8c82c6f995ae3761bd9fe2ad4cfc9b0940a862709a176c526d9d"
+    },
+    "apps/website/public/audio/black-abs/shift-down-1.wav": {
+      "source": "499773",
+      "sha256": "17e7d5649b72ed143a8d5273971af7d6ebe1f15aebdfcd673ba57849e723eabe"
+    },
+    "apps/website/public/audio/black-abs/shift-down-2.wav": {
+      "source": "499773",
+      "sha256": "7a0496a15993dba8542f55a7f455e508fc2d590bf61b65e6c1342c2ee0f33b33"
+    },
+    "apps/website/public/audio/black-abs/shift-down-3.wav": {
+      "source": "499773",
+      "sha256": "17d613d9ee86c2e0fe11545dbf43f9790abd424164edcfb1439fb7f2fa83262a"
+    },
+    "apps/website/public/audio/black-abs/shift-down-4.wav": {
+      "source": "499773",
+      "sha256": "058f42b39589749f41664e05cffa1c2b73950db91d2ca5ff2bb61b559df01825"
+    },
+    "apps/website/public/audio/black-abs/shift-up-1.wav": {
+      "source": "499773",
+      "sha256": "4d4eeea3dbbcbdc661685cce52add360a82bf3e56b467a5d6d74a36070dd48f2"
+    },
+    "apps/website/public/audio/black-abs/shift-up-2.wav": {
+      "source": "499773",
+      "sha256": "0005998a47a642ef6ecc7d78ea89e2012a5f63a0370e6075e69350a036474eb1"
+    },
+    "apps/website/public/audio/black-abs/shift-up-3.wav": {
+      "source": "499773",
+      "sha256": "00ce291e3bff54f9519cac04510bdea13ad1ec379ae628b9ce658bbfbc0374cb"
+    },
+    "apps/website/public/audio/black-abs/shift-up-4.wav": {
+      "source": "499773",
+      "sha256": "0ec4677def4a683486b12617067e3affe680dd5a43345f23620391c42a853594"
+    },
+    "apps/website/public/audio/black-abs/space-down-1.wav": {
+      "source": "499773",
+      "sha256": "8218ee43e689c11e4503e4b02b799cbe6a9e95778c373165f96d57fd02d531e1"
+    },
+    "apps/website/public/audio/black-abs/space-down-2.wav": {
+      "source": "499773",
+      "sha256": "48c04cdac03d37d6ff7b726ef3faacca831247f510085013989472c583582118"
+    },
+    "apps/website/public/audio/black-abs/space-down-3.wav": {
+      "source": "499773",
+      "sha256": "9c535fa74467c863c83eed773ca287a29d7eb57d25ea17d05b456dcf8d87b580"
+    },
+    "apps/website/public/audio/black-abs/space-down-4.wav": {
+      "source": "499773",
+      "sha256": "9d04f3419836136a61e7919d474f1f8eed462ef1b7b272f69afaaf0ee6b62ea6"
+    },
+    "apps/website/public/audio/black-abs/space-up-1.wav": {
+      "source": "499773",
+      "sha256": "8d85309b357300bb59364e11e4a6b712d75b7caabb651a0e747160ed9c96bb7c"
+    },
+    "apps/website/public/audio/black-abs/space-up-2.wav": {
+      "source": "499773",
+      "sha256": "9ed31fcdfd97eaeb747d884a1dc679b6b21d6108531b1aa00b2b1ee6626cc071"
+    },
+    "apps/website/public/audio/black-abs/space-up-3.wav": {
+      "source": "499773",
+      "sha256": "a2fc16fd3b1e789465b0bc1e64edbb0484ac2b831c80bd283d4f6eb8042baf97"
+    },
+    "apps/website/public/audio/black-abs/space-up-4.wav": {
+      "source": "499773",
+      "sha256": "cb9ba8999ab25117af3764608ce807815273011483d2d6f5a009dac56cbd038b"
+    },
+    "apps/website/public/audio/black-abs/tab-down-1.wav": {
+      "source": "499773",
+      "sha256": "f34e6ce22404b65cb0aa80f16be3c00339456ee20528b6b17cf7bf65e959ef3f"
+    },
+    "apps/website/public/audio/black-abs/tab-down-2.wav": {
+      "source": "499773",
+      "sha256": "e49b236bf6e70ba73e257d630b136f3736c2ef23e787ea4e5e9c0c5310b17370"
+    },
+    "apps/website/public/audio/black-abs/tab-down-3.wav": {
+      "source": "499773",
+      "sha256": "9647256770b430edd1210d691940b29fc726b6625f5f6048aa9b3dfd6be47985"
+    },
+    "apps/website/public/audio/black-abs/tab-down-4.wav": {
+      "source": "499773",
+      "sha256": "3760e5c78f85ea997424cba62591e7f83508286d6ce58f350043a449bdf87274"
+    },
+    "apps/website/public/audio/black-abs/tab-up-1.wav": {
+      "source": "499773",
+      "sha256": "a06fc1fc2260ae8b293039509f5e1abb02b47284ee1d68b763334979e8df738c"
+    },
+    "apps/website/public/audio/black-abs/tab-up-2.wav": {
+      "source": "499773",
+      "sha256": "e3170d68add8bee62d224d3782011f62154f33429c17360a99123e397f1e6b2d"
+    },
+    "apps/website/public/audio/black-abs/tab-up-3.wav": {
+      "source": "499773",
+      "sha256": "1c7d39d4ee2cabd8c608d319ac52700831f81ce206fad31ac7de632ad2c0e44c"
+    },
+    "apps/website/public/audio/black-abs/tab-up-4.wav": {
+      "source": "499773",
+      "sha256": "50c3542831d423edd06c939904cd02b04e79efb65f41562067e693829863c9f4"
+    },
+    "soundpacks/black-pbt/bank.ktb": {
+      "source": "499773",
+      "sha256": "5effcd1b9aefe72171010e8da06a8c9df37b90e28d20d4135278f9be52cb5e63"
+    },
+    "apps/website/public/audio/black-pbt/arrows-down-1.wav": {
+      "source": "499773",
+      "sha256": "2fa2707da016127d23e80d85b4db5d18f91e577e00abc89d0f46dac17227832a"
+    },
+    "apps/website/public/audio/black-pbt/arrows-down-2.wav": {
+      "source": "499773",
+      "sha256": "ea408cb5414ce3aebf5cce5fe7568572de993194d78b28451771a02f93f7a162"
+    },
+    "apps/website/public/audio/black-pbt/arrows-down-3.wav": {
+      "source": "499773",
+      "sha256": "9bfb214d1fd50091cdcf7fa42de4f108eb58859fef5713782a98a032b508b135"
+    },
+    "apps/website/public/audio/black-pbt/arrows-down-4.wav": {
+      "source": "499773",
+      "sha256": "a84c3e5b3f7cf6279e888f5d10576d98faba511c883d3a06ab515cea389bae86"
+    },
+    "apps/website/public/audio/black-pbt/arrows-up-1.wav": {
+      "source": "499773",
+      "sha256": "44fab02960fe76c57285e9fbe3610da5d2de71e79b5a1212e7aba1c99d5615b2"
+    },
+    "apps/website/public/audio/black-pbt/arrows-up-2.wav": {
+      "source": "499773",
+      "sha256": "7468359fa3aa93eef71369638fc83fcf4d4036d4516ca3d591551c888c230afd"
+    },
+    "apps/website/public/audio/black-pbt/arrows-up-3.wav": {
+      "source": "499773",
+      "sha256": "dcbc64a9ff240b8a00d4b77e6b3117e8cd63dcb8b4ed6a27cbe0826dacdde225"
+    },
+    "apps/website/public/audio/black-pbt/arrows-up-4.wav": {
+      "source": "499773",
+      "sha256": "a44b8c128a2afdea16437d804cef32b6936211390b1473d441b6a291297b909a"
+    },
+    "apps/website/public/audio/black-pbt/backspace-down-1.wav": {
+      "source": "499773",
+      "sha256": "423b01dceaeb45ed6538a7e3b181d0a660ef18dfa512e39d8afae7e0b4caa0a3"
+    },
+    "apps/website/public/audio/black-pbt/backspace-down-2.wav": {
+      "source": "499773",
+      "sha256": "b91f298381246b3979dff13341c7f96076f41721549392e9d2a925b1c1648ffc"
+    },
+    "apps/website/public/audio/black-pbt/backspace-down-3.wav": {
+      "source": "499773",
+      "sha256": "508b781faede054f0f82bf4e6be9431b63a2546eccd85b7331861fe9218b7f93"
+    },
+    "apps/website/public/audio/black-pbt/backspace-down-4.wav": {
+      "source": "499773",
+      "sha256": "e3658fe5a034b82d6044af628f567ad9a2cd19b293995186578eb7f5a3e873b0"
+    },
+    "apps/website/public/audio/black-pbt/backspace-up-1.wav": {
+      "source": "499773",
+      "sha256": "9d3ccf1fb0d6950248f496a0d2a126da266dece17db8fe58ffc6cd28913b7a63"
+    },
+    "apps/website/public/audio/black-pbt/backspace-up-2.wav": {
+      "source": "499773",
+      "sha256": "094f7ed84f3decead79a847c7369040bcd329ca5197a179ff5ab547b3467b371"
+    },
+    "apps/website/public/audio/black-pbt/backspace-up-3.wav": {
+      "source": "499773",
+      "sha256": "54cc320b4f6b184784ba5cfe8d798a0ed0c0f78307f755ecb259e17cbf59149f"
+    },
+    "apps/website/public/audio/black-pbt/backspace-up-4.wav": {
+      "source": "499773",
+      "sha256": "c951c93881e7b1b8dfcf14769b8dc77be67b4b9d6c43cb319ef75d5573f65e39"
+    },
+    "apps/website/public/audio/black-pbt/default-down-1.wav": {
+      "source": "499773",
+      "sha256": "0cf5174bd9bbc627bc8b3d845f9d74c508406e38f4e27fe7f5f76ea45a157c56"
+    },
+    "apps/website/public/audio/black-pbt/default-down-2.wav": {
+      "source": "499773",
+      "sha256": "44130249034f93ed791bc9b0098834bd8b1ffe4c281c61b3d09684c5b2d1ec6f"
+    },
+    "apps/website/public/audio/black-pbt/default-down-3.wav": {
+      "source": "499773",
+      "sha256": "5974dedfbff58707809386e9389f104d3cd5f474f806bb1511474f2c0e32e677"
+    },
+    "apps/website/public/audio/black-pbt/default-down-4.wav": {
+      "source": "499773",
+      "sha256": "cec65c6fbe99c45803571f84dda519f22d38221584e912468e39da6fe62f769a"
+    },
+    "apps/website/public/audio/black-pbt/default-up-1.wav": {
+      "source": "499773",
+      "sha256": "5e8173e0d6f5922b543ab511b4536f27c4bcae5755e722cb61589c0d4a165cb8"
+    },
+    "apps/website/public/audio/black-pbt/default-up-2.wav": {
+      "source": "499773",
+      "sha256": "4434bc54d28538e407a2b859a9b1793fdc44d57572683ad9814d57c32306d958"
+    },
+    "apps/website/public/audio/black-pbt/default-up-3.wav": {
+      "source": "499773",
+      "sha256": "40991ccb38473f072092f95a6c95b7ef4a46ace9310ebc876e72c54f1685d7a1"
+    },
+    "apps/website/public/audio/black-pbt/default-up-4.wav": {
+      "source": "499773",
+      "sha256": "b457f83986a5fe2a0cae5deb9e733881c2f8c8ef9e19fece30d7ab9d8a871293"
+    },
+    "apps/website/public/audio/black-pbt/enter-down-1.wav": {
+      "source": "499773",
+      "sha256": "1e26df43850fe139eed782912523f8ab6ae32f6f8c1c83f2ed2f4e455b6654e6"
+    },
+    "apps/website/public/audio/black-pbt/enter-down-2.wav": {
+      "source": "499773",
+      "sha256": "e4d3cbd86e58e8ef2c7f9e65afb44c811821233fc504ec609064eb03498289b7"
+    },
+    "apps/website/public/audio/black-pbt/enter-down-3.wav": {
+      "source": "499773",
+      "sha256": "bf2d8eecfbb4ab93c135bd48f453200d10b91e0d652d282cf32a18907dc94d00"
+    },
+    "apps/website/public/audio/black-pbt/enter-down-4.wav": {
+      "source": "499773",
+      "sha256": "a8d2ef47dc036b1fe83ae81bbe0b5d65627525ffa49dac70fa388866723bb63c"
+    },
+    "apps/website/public/audio/black-pbt/enter-up-1.wav": {
+      "source": "499773",
+      "sha256": "564b9717afabd4cc9b1d1aa5e5f77e773be0e0064176609fd95b325512688843"
+    },
+    "apps/website/public/audio/black-pbt/enter-up-2.wav": {
+      "source": "499773",
+      "sha256": "16692b08046c3c3bcf74cdca982999308e1504445cc70192feadeb0f7ace58e4"
+    },
+    "apps/website/public/audio/black-pbt/enter-up-3.wav": {
+      "source": "499773",
+      "sha256": "218234e5119eb72313f052807035c1acec04e9962901f4012e8b58dcd78de92b"
+    },
+    "apps/website/public/audio/black-pbt/enter-up-4.wav": {
+      "source": "499773",
+      "sha256": "60e5c37a19f2f24bd0cc2059a077b27bfc7e3aa051a86d33795e209b29f8fc4f"
+    },
+    "apps/website/public/audio/black-pbt/escape-down-1.wav": {
+      "source": "499773",
+      "sha256": "acf3aee5a50ba3bb190572b866dd40e8f59bd25396b46908aaa6a4c011341511"
+    },
+    "apps/website/public/audio/black-pbt/escape-down-2.wav": {
+      "source": "499773",
+      "sha256": "77cdc27ac6034e799e49bd2722fbeb34f61e7989324909381bfc25aa3501f93c"
+    },
+    "apps/website/public/audio/black-pbt/escape-down-3.wav": {
+      "source": "499773",
+      "sha256": "af053ef09f72334fed549875f5c4eccd24cbcc7379ea733360e14d79fe1ee795"
+    },
+    "apps/website/public/audio/black-pbt/escape-down-4.wav": {
+      "source": "499773",
+      "sha256": "534569caa9a271170aca9f6986bfd29b0cafcf18ef1275673ff539abda04c858"
+    },
+    "apps/website/public/audio/black-pbt/escape-up-1.wav": {
+      "source": "499773",
+      "sha256": "7186190e7786bc7d405dab385564f0d437ab74ebd140d383c3f26feafe44bbea"
+    },
+    "apps/website/public/audio/black-pbt/escape-up-2.wav": {
+      "source": "499773",
+      "sha256": "cc8cf45e0021980031c7cfc26cbe647f3f92ace469a6193d6bd125c428fc5173"
+    },
+    "apps/website/public/audio/black-pbt/escape-up-3.wav": {
+      "source": "499773",
+      "sha256": "60bb108bfe91794671c0a939fb956b7f20ab8228502fea0e3c8d4fa6acfac81a"
+    },
+    "apps/website/public/audio/black-pbt/escape-up-4.wav": {
+      "source": "499773",
+      "sha256": "2a869966883eae01de221f9f19d00dd6bdb6f5db8c8ca1716bb8b76ee65a2e4b"
+    },
+    "apps/website/public/audio/black-pbt/function-down-1.wav": {
+      "source": "499773",
+      "sha256": "dfab81e6a9d9c9b29b9f97996992427db7b0b22de4e863e846aabd06de6bbf2a"
+    },
+    "apps/website/public/audio/black-pbt/function-down-2.wav": {
+      "source": "499773",
+      "sha256": "569d6c360f9a38175830efeae146524f0ff2395b247798983242c9e9c116dad8"
+    },
+    "apps/website/public/audio/black-pbt/function-down-3.wav": {
+      "source": "499773",
+      "sha256": "0dc469320c8973c76ca5c67b3fb2dc95883668881a79e298c00a51c08b241d3e"
+    },
+    "apps/website/public/audio/black-pbt/function-down-4.wav": {
+      "source": "499773",
+      "sha256": "e62e94f2fca811bc2177b2b17908f311fecf1bab7e3ada29c6df916a5f96d498"
+    },
+    "apps/website/public/audio/black-pbt/function-up-1.wav": {
+      "source": "499773",
+      "sha256": "c081531e936abefad051b7120478961e6d546998e512902d3fb34438ce06e2ad"
+    },
+    "apps/website/public/audio/black-pbt/function-up-2.wav": {
+      "source": "499773",
+      "sha256": "0323b125af5d1d3ee9f70d58317909676ee27b9d0de7ca3524f27a2dc78a7607"
+    },
+    "apps/website/public/audio/black-pbt/function-up-3.wav": {
+      "source": "499773",
+      "sha256": "de7d735254fec039994d3e5de771bef56ac9ec34b04a173b7de5b2eeffbf1641"
+    },
+    "apps/website/public/audio/black-pbt/function-up-4.wav": {
+      "source": "499773",
+      "sha256": "47eb3b0698dd282287e3fe598840f925fa301e8d2d8c722bf56556618cf5fe21"
+    },
+    "apps/website/public/audio/black-pbt/shift-down-1.wav": {
+      "source": "499773",
+      "sha256": "8dfdb174c0d2d0c5a9d2b713180984ad832a06be76914e4cf15605fdbdcd2b12"
+    },
+    "apps/website/public/audio/black-pbt/shift-down-2.wav": {
+      "source": "499773",
+      "sha256": "c2e2a4241b29a9c6122b9df8c18a43af206e4d56e78abf7bfad968ee7f5fc055"
+    },
+    "apps/website/public/audio/black-pbt/shift-down-3.wav": {
+      "source": "499773",
+      "sha256": "67d3689222ae6b9ae45d78df5830566e64030608daae59fdeff2881ae52550e0"
+    },
+    "apps/website/public/audio/black-pbt/shift-down-4.wav": {
+      "source": "499773",
+      "sha256": "98a07b0b60a26b8cceef5016b7db2cf8b02afefde8e3154d469a7dfbb0898c78"
+    },
+    "apps/website/public/audio/black-pbt/shift-up-1.wav": {
+      "source": "499773",
+      "sha256": "023a33df4eaf153361cc17c4521878e2af04675ddc20a8d4eea32591bd23e154"
+    },
+    "apps/website/public/audio/black-pbt/shift-up-2.wav": {
+      "source": "499773",
+      "sha256": "186e572424bdca18e901bf826620da36866a690d6f60eb9cf13fbba3a68fbcb2"
+    },
+    "apps/website/public/audio/black-pbt/shift-up-3.wav": {
+      "source": "499773",
+      "sha256": "ab04d4a2d9fdde53ce574804a686b1ca09fcb8a6e5f5e08fb766a23b6870ad83"
+    },
+    "apps/website/public/audio/black-pbt/shift-up-4.wav": {
+      "source": "499773",
+      "sha256": "bfe38d102b29790c58c9d32ca67871946449898a79e978d8262d5ed0dbc07869"
+    },
+    "apps/website/public/audio/black-pbt/space-down-1.wav": {
+      "source": "499773",
+      "sha256": "ae84c1276bc6520455ebc24ab65a82de1c7f8eb18ce6f763d50a6884ff59c2f4"
+    },
+    "apps/website/public/audio/black-pbt/space-down-2.wav": {
+      "source": "499773",
+      "sha256": "4efdc17de8c588da19224f03519b090c1c1df11a6633587b951f54cc216af004"
+    },
+    "apps/website/public/audio/black-pbt/space-down-3.wav": {
+      "source": "499773",
+      "sha256": "9f4f418e5a6e62147c8d97366454654e68ab437fc6c6592576e55af9e8ec2e2d"
+    },
+    "apps/website/public/audio/black-pbt/space-down-4.wav": {
+      "source": "499773",
+      "sha256": "0e92b78e056e7ceed2aeab93ff17e7532f557145ce68a53469e46b070cacd766"
+    },
+    "apps/website/public/audio/black-pbt/space-up-1.wav": {
+      "source": "499773",
+      "sha256": "148d25a3be75197379fbcf7cda94aafad744c0f711f342a4d5a27258cd9f3991"
+    },
+    "apps/website/public/audio/black-pbt/space-up-2.wav": {
+      "source": "499773",
+      "sha256": "684f5a015ea5069516c8d4558dc32b9d849a64627c4b6d21805d8fba189627d5"
+    },
+    "apps/website/public/audio/black-pbt/space-up-3.wav": {
+      "source": "499773",
+      "sha256": "ad2726d4fed0cb34c129e523f66a1b488f3d7648a7c94a03a03ff98c1bcfc9b5"
+    },
+    "apps/website/public/audio/black-pbt/space-up-4.wav": {
+      "source": "499773",
+      "sha256": "b480e2942bc0d149a089517cc738157997b10d895b2c50c7c62ba27594eeffb7"
+    },
+    "apps/website/public/audio/black-pbt/tab-down-1.wav": {
+      "source": "499773",
+      "sha256": "e8ce74abcc1a29ba94c8729471c222eab7fced8b3b1105c5fad70c7031bdd907"
+    },
+    "apps/website/public/audio/black-pbt/tab-down-2.wav": {
+      "source": "499773",
+      "sha256": "af6e1cebfb4e4dfa07c934ef0d5ea0b989e509992b51a36cf267d75600d6d2d5"
+    },
+    "apps/website/public/audio/black-pbt/tab-down-3.wav": {
+      "source": "499773",
+      "sha256": "345d518e9273eb2f3a8e05e466aef23b045f87d5f806412edb5e79914847f03f"
+    },
+    "apps/website/public/audio/black-pbt/tab-down-4.wav": {
+      "source": "499773",
+      "sha256": "48037247dac588a1337329e982f0e13d7ba2dee72eef12e4ff4cd7c2a869a4df"
+    },
+    "apps/website/public/audio/black-pbt/tab-up-1.wav": {
+      "source": "499773",
+      "sha256": "501fd3cbf82f989d2e275b1013b6d2c9afbbe25d45d67acb8291e6e2e10d2d40"
+    },
+    "apps/website/public/audio/black-pbt/tab-up-2.wav": {
+      "source": "499773",
+      "sha256": "6f9c48269e8f7edd0ade1cee67925a674057cd988c75d2e82b60c1288112a87b"
+    },
+    "apps/website/public/audio/black-pbt/tab-up-3.wav": {
+      "source": "499773",
+      "sha256": "1d2a5f966d3ab816f287ea7e4cb951a8bc36cc3c2313c34cd2fc1ff18ece286e"
+    },
+    "apps/website/public/audio/black-pbt/tab-up-4.wav": {
+      "source": "499773",
+      "sha256": "c865c37b66b472a700eed2190d79d8045b98f990c8151caee047d5edc8992a2e"
+    },
+    "soundpacks/blue/bank.ktb": {
+      "source": "546166",
+      "sha256": "73d8092410b48c4c4b4b179805ebdbfaa75d9a236bac1ab8adba4566114e189e"
+    },
+    "apps/website/public/audio/blue/arrows-down-1.wav": {
+      "source": "546166",
+      "sha256": "9c48b81f405a11439261f1814bf543e0aeab601dfc0d54212a27b1ae6f487a6d"
+    },
+    "apps/website/public/audio/blue/arrows-down-2.wav": {
+      "source": "546166",
+      "sha256": "5e4be9af7edf965d4ac9a8a1c50f85141caa6f14780923999c505a95a1d5f6d2"
+    },
+    "apps/website/public/audio/blue/arrows-down-3.wav": {
+      "source": "546166",
+      "sha256": "b919aa503886cb5d96362bfe28c5f40e3934edc24984d69513c80fa7a49280ce"
+    },
+    "apps/website/public/audio/blue/arrows-down-4.wav": {
+      "source": "546166",
+      "sha256": "2e752c642e2368c887992f0b9a11cbcd3c900b5d8ce4058bdbd9a0890baa9c37"
+    },
+    "apps/website/public/audio/blue/arrows-up-1.wav": {
+      "source": "546166",
+      "sha256": "c6be50cdf97cddca752ac2f54efb13e6ece81a0d11c93f090205f87224ca757a"
+    },
+    "apps/website/public/audio/blue/arrows-up-2.wav": {
+      "source": "546166",
+      "sha256": "9310b7e296057fc63891895425f8036edb9102abe2b2a684967cd087d35f03b5"
+    },
+    "apps/website/public/audio/blue/arrows-up-3.wav": {
+      "source": "546166",
+      "sha256": "5c515cecacb4c91b9adc0b694abe2714b2d8c9d82dc1b8a80ee5071dc44df74b"
+    },
+    "apps/website/public/audio/blue/arrows-up-4.wav": {
+      "source": "546166",
+      "sha256": "15324cdee53cf287ff400b1a59ca5e72b1a98dadf61ef0ff473addaee2497346"
+    },
+    "apps/website/public/audio/blue/backspace-down-1.wav": {
+      "source": "546166",
+      "sha256": "6cadb0ad54f9013b93327fb1b121f53b2947a93faa4ff7e7d4ebc6d6031562da"
+    },
+    "apps/website/public/audio/blue/backspace-down-2.wav": {
+      "source": "546166",
+      "sha256": "29e4dff875eeaa70dd33eb20f9a2bac238d1e98ddbac3a04b0a1cb5a162013cd"
+    },
+    "apps/website/public/audio/blue/backspace-down-3.wav": {
+      "source": "546166",
+      "sha256": "613457fbbe1033a220fc05b6e96891afc36f38525bfa4d6f1993a1a97761f977"
+    },
+    "apps/website/public/audio/blue/backspace-down-4.wav": {
+      "source": "546166",
+      "sha256": "2e3393cea8313d93a4107258080aaf5c5e3599e17617a6ca4310b8bac52c884a"
+    },
+    "apps/website/public/audio/blue/backspace-up-1.wav": {
+      "source": "546166",
+      "sha256": "6be162b5fb46212e5046ab8c35fb80d0e0165406a0376ca7b4be278405c606a8"
+    },
+    "apps/website/public/audio/blue/backspace-up-2.wav": {
+      "source": "546166",
+      "sha256": "98a9c44d0b36a71369c5d5bef4d0a167321622b7124fee0bc61675e4f372e5a5"
+    },
+    "apps/website/public/audio/blue/backspace-up-3.wav": {
+      "source": "546166",
+      "sha256": "67b0ffa4cfde04350a0e8851715e456d4c967353a5da524b50f2671953a45265"
+    },
+    "apps/website/public/audio/blue/backspace-up-4.wav": {
+      "source": "546166",
+      "sha256": "626bc1a97f9b1a89c85a6c44ff68de59aaf2aec5b78697ae4a4f1cd129d191a2"
+    },
+    "apps/website/public/audio/blue/default-down-1.wav": {
+      "source": "546166",
+      "sha256": "5478ab65597c55b11b426531e89016d1f3dd64c0610b690cfa3f395d5296011e"
+    },
+    "apps/website/public/audio/blue/default-down-2.wav": {
+      "source": "546166",
+      "sha256": "fb231db1d3ca1b4df69956f0f5e09adcab3cc5932a6e9e05b216bb9282bb1987"
+    },
+    "apps/website/public/audio/blue/default-down-3.wav": {
+      "source": "546166",
+      "sha256": "2cd33cba94f033544542bb845aad67bc4295b64db83d0ba6c4083ad43ba22ed4"
+    },
+    "apps/website/public/audio/blue/default-down-4.wav": {
+      "source": "546166",
+      "sha256": "e79a4de14bc10558bb21b81fa83c7e78f0c5bd8fa21278361e538d8780dc5dc0"
+    },
+    "apps/website/public/audio/blue/default-up-1.wav": {
+      "source": "546166",
+      "sha256": "21413cef09ed57422b0605730ad566df748a35b8183e7297cad15f5c10c3f5db"
+    },
+    "apps/website/public/audio/blue/default-up-2.wav": {
+      "source": "546166",
+      "sha256": "1430d065bd088ff22a4dfe3b86504cf6388eda8dbbfc1d79f27fc81ef730b9d6"
+    },
+    "apps/website/public/audio/blue/default-up-3.wav": {
+      "source": "546166",
+      "sha256": "afd50520bc593678874a96cc04f8e9dea28e12bd3780e1632a9cefbc4c4845a2"
+    },
+    "apps/website/public/audio/blue/default-up-4.wav": {
+      "source": "546166",
+      "sha256": "b85d726594c14b7fe3a803af4fc7a3e59c1b5484f33327da965477be028c6893"
+    },
+    "apps/website/public/audio/blue/enter-down-1.wav": {
+      "source": "546166",
+      "sha256": "ac5827e033194361467a8f2fe7d890fe10fc66b7bcf8726eb609eb6836ef7112"
+    },
+    "apps/website/public/audio/blue/enter-down-2.wav": {
+      "source": "546166",
+      "sha256": "ade84c5e368ad2cded54e9162f3f56d132a9b0103a463497dc91fe7e4c4cc0b4"
+    },
+    "apps/website/public/audio/blue/enter-down-3.wav": {
+      "source": "546166",
+      "sha256": "3ea20e95d3b4745a65b21ae591f0c7c038b6bb41b706058883e9e4c1b6175555"
+    },
+    "apps/website/public/audio/blue/enter-down-4.wav": {
+      "source": "546166",
+      "sha256": "8631f1e3531e7cd4233936e5dbc39f6fd86ebd186c580cbe31c28a145a856b1c"
+    },
+    "apps/website/public/audio/blue/enter-up-1.wav": {
+      "source": "546166",
+      "sha256": "eb61dabec83dc2df3777f2927fe9433b88a2488b24701cd219939570ee00ebfc"
+    },
+    "apps/website/public/audio/blue/enter-up-2.wav": {
+      "source": "546166",
+      "sha256": "0fbaf686124e3f5b9807802a98088f76149dd099f3c54d6b0b0c6f840471fa0d"
+    },
+    "apps/website/public/audio/blue/enter-up-3.wav": {
+      "source": "546166",
+      "sha256": "886a7a7162a33326e7d02eef6e33fc2ec8f3a7a835782769e8e02dbca6348699"
+    },
+    "apps/website/public/audio/blue/enter-up-4.wav": {
+      "source": "546166",
+      "sha256": "1cd31658d835b8627617e26cecf998970da77a64a118e83e8d221a6e9b0358ab"
+    },
+    "apps/website/public/audio/blue/escape-down-1.wav": {
+      "source": "546166",
+      "sha256": "c199d844fadd9a2ef7baf8187581ace0d46ac945b52685e1ecf790b728776ba4"
+    },
+    "apps/website/public/audio/blue/escape-down-2.wav": {
+      "source": "546166",
+      "sha256": "2178d9ba4211230cfb1b3d6bde696f12fe0c18aae99626311ff46e3e2277a371"
+    },
+    "apps/website/public/audio/blue/escape-down-3.wav": {
+      "source": "546166",
+      "sha256": "6660eedbadb40b5751c25530bdb7d316bed3d5d5b676d15b2d72efcb736fb4fe"
+    },
+    "apps/website/public/audio/blue/escape-down-4.wav": {
+      "source": "546166",
+      "sha256": "01dd0012da5272a9a0367ef6bb192146395149b57dd35ea3f3c9331c041c9600"
+    },
+    "apps/website/public/audio/blue/escape-up-1.wav": {
+      "source": "546166",
+      "sha256": "d6caaa1b99e64d8930c68853bd6fbd8824c61c1c827e838eba624895235aed6e"
+    },
+    "apps/website/public/audio/blue/escape-up-2.wav": {
+      "source": "546166",
+      "sha256": "f4c8a31d311d1ce4c533344cced2d303f8bb075e337d8582f18de4bd15cba38c"
+    },
+    "apps/website/public/audio/blue/escape-up-3.wav": {
+      "source": "546166",
+      "sha256": "84340b22dfe10e6ee9222a0b198cabeb63a651e3c3c46e79ab7cd23eefc9cb41"
+    },
+    "apps/website/public/audio/blue/escape-up-4.wav": {
+      "source": "546166",
+      "sha256": "80650c628b4a385be3d79b45a4f8912091bf8ba039dfcecf403e178dc0e951bd"
+    },
+    "apps/website/public/audio/blue/function-down-1.wav": {
+      "source": "546166",
+      "sha256": "281fd1eec40f2dd332faa56f35fffd4a3f1e8abbf0414466db992f4515cde118"
+    },
+    "apps/website/public/audio/blue/function-down-2.wav": {
+      "source": "546166",
+      "sha256": "dc51e0ae37e1adeb69c3f266c52c90d5695ff8c1eef4d5c8c516fbc6eab2c498"
+    },
+    "apps/website/public/audio/blue/function-down-3.wav": {
+      "source": "546166",
+      "sha256": "83d6cce24c7f12bfcbbf1a7e6d6ddea4c4f7894ce34ee5de966ad54db3931485"
+    },
+    "apps/website/public/audio/blue/function-down-4.wav": {
+      "source": "546166",
+      "sha256": "1520f5817e034097eb356c5998baa2e4441db1a01919bb98d1c37c6c998ff7c7"
+    },
+    "apps/website/public/audio/blue/function-up-1.wav": {
+      "source": "546166",
+      "sha256": "e8c8b69f8e50e40942e20dde0c7851c49c9a651b82282a6a66bd27781301e992"
+    },
+    "apps/website/public/audio/blue/function-up-2.wav": {
+      "source": "546166",
+      "sha256": "a0c0d5ef15fcac2fa71a2dac73e6715f45a127602104027a67ae72b8f6ecf1d2"
+    },
+    "apps/website/public/audio/blue/function-up-3.wav": {
+      "source": "546166",
+      "sha256": "ec6a1e6b15a7ac530a91fb8000eccb12db62819ff770135280bacbc0b83bbe24"
+    },
+    "apps/website/public/audio/blue/function-up-4.wav": {
+      "source": "546166",
+      "sha256": "a7df6f2935b0d8019a1a1314be38b09aa38eb0607f65cfa39f79ea6b625f94be"
+    },
+    "apps/website/public/audio/blue/shift-down-1.wav": {
+      "source": "546166",
+      "sha256": "6c7efc743b7d031a29ecf28988c6696a671ab6f91b324222a69864c71b946643"
+    },
+    "apps/website/public/audio/blue/shift-down-2.wav": {
+      "source": "546166",
+      "sha256": "8412b1c2d775a2569226fc6bf77c606b2113eda14dbe7c3c106c59367877f8c7"
+    },
+    "apps/website/public/audio/blue/shift-down-3.wav": {
+      "source": "546166",
+      "sha256": "a892c0bba2c4c6d24be3644b8ce6bc0cf2c670b3da827d30cb6fb54b43ec7d72"
+    },
+    "apps/website/public/audio/blue/shift-down-4.wav": {
+      "source": "546166",
+      "sha256": "798b402178600ca726bd6e7f461e44b93f7463a5f40080c8cdf414958dc5be03"
+    },
+    "apps/website/public/audio/blue/shift-up-1.wav": {
+      "source": "546166",
+      "sha256": "28e30430fbe50887d324d3bab38410fdf89c47b08ca41e0c0ab8b46ade7b8baf"
+    },
+    "apps/website/public/audio/blue/shift-up-2.wav": {
+      "source": "546166",
+      "sha256": "506e19afd5890f64d02605168f61b565efeeb25ecb5c9ad00d1fad0b9b21e330"
+    },
+    "apps/website/public/audio/blue/shift-up-3.wav": {
+      "source": "546166",
+      "sha256": "a8111e33e05616a1b7dacc1563b12445c6a72cd187b8c3005540536292abaa7f"
+    },
+    "apps/website/public/audio/blue/shift-up-4.wav": {
+      "source": "546166",
+      "sha256": "6cffe868789f7fec4ab0955e66c64ea3a9381d647b4d69716f30ed7ce548fe47"
+    },
+    "apps/website/public/audio/blue/space-down-1.wav": {
+      "source": "546166",
+      "sha256": "c1a9fd93dd8befb674e155511f3d59ddfc19306212a39fae7794f37e912598cf"
+    },
+    "apps/website/public/audio/blue/space-down-2.wav": {
+      "source": "546166",
+      "sha256": "77fcecc5de2ee9ef5d8a1a3461a73cef691080c0a794c77cd8fae45bc42d58ca"
+    },
+    "apps/website/public/audio/blue/space-down-3.wav": {
+      "source": "546166",
+      "sha256": "310e41372229e00c55c61c2a78bb1142d9cddbcef4271ef7d964c9461453a806"
+    },
+    "apps/website/public/audio/blue/space-down-4.wav": {
+      "source": "546166",
+      "sha256": "d2a2627434f6769f503c70b9b9df739badd35aa20255a1f44880a0a484d22dba"
+    },
+    "apps/website/public/audio/blue/space-up-1.wav": {
+      "source": "546166",
+      "sha256": "4ab7f2365cf1572a707a60ada885d33077e381bccd64cbc7e5da105812aeadde"
+    },
+    "apps/website/public/audio/blue/space-up-2.wav": {
+      "source": "546166",
+      "sha256": "74a57696a12d3907a79e6a1e6f9f0308f720abdcd0cf52287846047a8de9c9fe"
+    },
+    "apps/website/public/audio/blue/space-up-3.wav": {
+      "source": "546166",
+      "sha256": "caa0e20b4e9432846666774a33b1a019886a6a6412ae434c1bb715c5cc60dd0b"
+    },
+    "apps/website/public/audio/blue/space-up-4.wav": {
+      "source": "546166",
+      "sha256": "289b5a1d3fca454e0b9600fb084ad14ca6b1a3c78cbccefc2af2aaf732e12d9b"
+    },
+    "apps/website/public/audio/blue/tab-down-1.wav": {
+      "source": "546166",
+      "sha256": "43e3239dc568afbc79e82ca73b3142ef7dd14b5327b60bbe3c80ab87f2c350c2"
+    },
+    "apps/website/public/audio/blue/tab-down-2.wav": {
+      "source": "546166",
+      "sha256": "ef75fe763c3db20820014f6949c2ec8781f4e6f3dd2cf1f17bcc05715ffe202d"
+    },
+    "apps/website/public/audio/blue/tab-down-3.wav": {
+      "source": "546166",
+      "sha256": "8cf9c04beced37cacaef9961d86efc8ab00af7ab7e5391c5faa87cca036e86fa"
+    },
+    "apps/website/public/audio/blue/tab-down-4.wav": {
+      "source": "546166",
+      "sha256": "1c7cdf545c7c13b26c396d55678b10b7c466106321e7c9374c91b2fc937856cf"
+    },
+    "apps/website/public/audio/blue/tab-up-1.wav": {
+      "source": "546166",
+      "sha256": "139f45bfabe1c3edea11d835bcb348172317f59d96a195ae58651623e8716b02"
+    },
+    "apps/website/public/audio/blue/tab-up-2.wav": {
+      "source": "546166",
+      "sha256": "98cef00dbfa04ef91f34671fb6cade7eb7e19b2946b2bcd89ed09462de159f45"
+    },
+    "apps/website/public/audio/blue/tab-up-3.wav": {
+      "source": "546166",
+      "sha256": "360db62f00d7a6eb4c7d46cb2b0743e018d7739522c9992430cbcd4c304223fb"
+    },
+    "apps/website/public/audio/blue/tab-up-4.wav": {
+      "source": "546166",
+      "sha256": "201614c3742963f789e09ee98cea157a1088d78101f2fa9242919fcf51db9b1a"
+    },
+    "soundpacks/brown/bank.ktb": {
+      "source": "499773",
+      "sha256": "2d292009ba061b069a56dd1a65ce52e2fd34c84145d6145f35ad6d201aaa78d6"
+    },
+    "apps/website/public/audio/brown/arrows-down-1.wav": {
+      "source": "499773",
+      "sha256": "ae8560c4097b059ccd7dbdc90faefad43f3f32ed8cd2f7101696d3f4dcfca33f"
+    },
+    "apps/website/public/audio/brown/arrows-down-2.wav": {
+      "source": "499773",
+      "sha256": "eac13eb8edc3c96b26d2da2dd9f2411301f23883534f69dc81a05813bb7d7834"
+    },
+    "apps/website/public/audio/brown/arrows-down-3.wav": {
+      "source": "499773",
+      "sha256": "5b33b4431dda89fa0c418d1223a24255806b6cf4eaead80a379baac75fff0c0c"
+    },
+    "apps/website/public/audio/brown/arrows-down-4.wav": {
+      "source": "499773",
+      "sha256": "12f7c7ed1db78f6554c004030554426df948bcbf29b8b90ab0140fc8e93771f0"
+    },
+    "apps/website/public/audio/brown/arrows-up-1.wav": {
+      "source": "499773",
+      "sha256": "64d8b379ab87b3088da1956c411a68ee7e847ef8f659fa08d3bec074d47ecf4b"
+    },
+    "apps/website/public/audio/brown/arrows-up-2.wav": {
+      "source": "499773",
+      "sha256": "9945d1f9fb71859cf8e80a1996fb1e0106ffb5815eaf35bd3808e49a9e6a38e5"
+    },
+    "apps/website/public/audio/brown/arrows-up-3.wav": {
+      "source": "499773",
+      "sha256": "c1a6767aef55bd0ba85fc51928bf653e80890ea4f19d4191eda808ee4c734530"
+    },
+    "apps/website/public/audio/brown/arrows-up-4.wav": {
+      "source": "499773",
+      "sha256": "e6c9d26682f26790ecf3feebe41b5e4dea5d6a4e85b1f8ff87902430be242d47"
+    },
+    "apps/website/public/audio/brown/backspace-down-1.wav": {
+      "source": "499773",
+      "sha256": "a0bfdb220e48c080c8e441ff14488fdc4a928dc5e87a35df5e5e5bb2a1ce95ef"
+    },
+    "apps/website/public/audio/brown/backspace-down-2.wav": {
+      "source": "499773",
+      "sha256": "b535138ac18fe2e143e38d7eafe2cfe3261e969b6b8ec73154e49f0036340414"
+    },
+    "apps/website/public/audio/brown/backspace-down-3.wav": {
+      "source": "499773",
+      "sha256": "fd00377b50e437d38721ade4f8699cd25aaf385b47d0e0ba62e07789f5ead715"
+    },
+    "apps/website/public/audio/brown/backspace-down-4.wav": {
+      "source": "499773",
+      "sha256": "9aa54778a7d24f4a26b3c53a79ae4ef7a82f636d5c6838d978320d94a3c690d0"
+    },
+    "apps/website/public/audio/brown/backspace-up-1.wav": {
+      "source": "499773",
+      "sha256": "f5240c43ef1c5829bf53c0e8785edd6db6538e7a4af9e4a92c5240b7332638f5"
+    },
+    "apps/website/public/audio/brown/backspace-up-2.wav": {
+      "source": "499773",
+      "sha256": "9243cf1cc2a2ad8aa0a5c936080658ecef302b98e221bfdccd242d0e11f31aee"
+    },
+    "apps/website/public/audio/brown/backspace-up-3.wav": {
+      "source": "499773",
+      "sha256": "f60a3c22dc44bc482353bc1739ee7eb6f4e5082a50453c47d168bdb386d979f5"
+    },
+    "apps/website/public/audio/brown/backspace-up-4.wav": {
+      "source": "499773",
+      "sha256": "2ec7b10ba763cca0be11157134a107a55d71665d717684847afcb1c43a0850dd"
+    },
+    "apps/website/public/audio/brown/default-down-1.wav": {
+      "source": "499773",
+      "sha256": "56b94b674937fd675378040acf82a5df4ea925641c26243066602d5393c5820c"
+    },
+    "apps/website/public/audio/brown/default-down-2.wav": {
+      "source": "499773",
+      "sha256": "d09d2132dac88e56204534a6d5c56eef9eeadd2992d7a6fe12aeb696225d7a8e"
+    },
+    "apps/website/public/audio/brown/default-down-3.wav": {
+      "source": "499773",
+      "sha256": "26ad8cdb403558526c101fd08972a7452d4c1f509432badf8f72a6fe51869fb0"
+    },
+    "apps/website/public/audio/brown/default-down-4.wav": {
+      "source": "499773",
+      "sha256": "15956ad6da5552ff765a5195daef26f9927c64643539f26f421d2fc77bf207fd"
+    },
+    "apps/website/public/audio/brown/default-up-1.wav": {
+      "source": "499773",
+      "sha256": "2bced8ad94a4b691db5ef0aa920f8e068526051ce546e7e08c606519144ec134"
+    },
+    "apps/website/public/audio/brown/default-up-2.wav": {
+      "source": "499773",
+      "sha256": "ab5590f63aad466a6d6911058ef5bfa0635304896c5788f12d933cfd968d0c9a"
+    },
+    "apps/website/public/audio/brown/default-up-3.wav": {
+      "source": "499773",
+      "sha256": "470478ec1e0cd36b6249cf432e1049a79e91fa8c982f683f9742ce5b76452c73"
+    },
+    "apps/website/public/audio/brown/default-up-4.wav": {
+      "source": "499773",
+      "sha256": "419681eece2c0063edda9e57e2abfe116cdad57d935671c57a20f6b170eca9f0"
+    },
+    "apps/website/public/audio/brown/enter-down-1.wav": {
+      "source": "499773",
+      "sha256": "df275cef2d37712fd42afb33b931e3b57e67253391492d1390d5748a7184369b"
+    },
+    "apps/website/public/audio/brown/enter-down-2.wav": {
+      "source": "499773",
+      "sha256": "2bde155b10f1c0e60df2c4186ece0eb56756014f41527491ed2df9dd4171a5f9"
+    },
+    "apps/website/public/audio/brown/enter-down-3.wav": {
+      "source": "499773",
+      "sha256": "79027c49ad72b6e50698782c2db3f711ece1494cd1d1f3910f3d165786541f60"
+    },
+    "apps/website/public/audio/brown/enter-down-4.wav": {
+      "source": "499773",
+      "sha256": "bae1c9958c872d045631261408807b0a0266dea2c50f4a2c0296d58f90ca94be"
+    },
+    "apps/website/public/audio/brown/enter-up-1.wav": {
+      "source": "499773",
+      "sha256": "cb90157856dd701351b7f21f48f79a20abf376b3c4c346bceb866d1f8d69dc00"
+    },
+    "apps/website/public/audio/brown/enter-up-2.wav": {
+      "source": "499773",
+      "sha256": "dc92ccdbd9e3ef8be4be4b3d0a50226ff2c160aca632b012acabc300cf73247f"
+    },
+    "apps/website/public/audio/brown/enter-up-3.wav": {
+      "source": "499773",
+      "sha256": "714c053170c89474457151dab71c1721db2985796446ae55f377c052c5f19de7"
+    },
+    "apps/website/public/audio/brown/enter-up-4.wav": {
+      "source": "499773",
+      "sha256": "a8bd91d1ea857ba0d066913fb39a96e64ea2a00ba324590a96dba382d825bdba"
+    },
+    "apps/website/public/audio/brown/escape-down-1.wav": {
+      "source": "499773",
+      "sha256": "be450e66edd214584ad52dac29983fe97a4e672fa7cb91b965cd0d56aa0760b0"
+    },
+    "apps/website/public/audio/brown/escape-down-2.wav": {
+      "source": "499773",
+      "sha256": "7f04bb20b25c7127c11f5336f929bbace5dcabb33f2ff1dfd64eac3e6a8383e9"
+    },
+    "apps/website/public/audio/brown/escape-down-3.wav": {
+      "source": "499773",
+      "sha256": "2f7ea7a734f17beb6f73fad8321dd4517280c4fe24564730dee82392073c6bed"
+    },
+    "apps/website/public/audio/brown/escape-down-4.wav": {
+      "source": "499773",
+      "sha256": "dd31903f5c2b34bb37e741db194cf7f54709b16d0691351e4189b081e538224d"
+    },
+    "apps/website/public/audio/brown/escape-up-1.wav": {
+      "source": "499773",
+      "sha256": "b0f3de86adefb8a520fd0c389e03aceb40190d27b8f146841dcb82c04ea90f97"
+    },
+    "apps/website/public/audio/brown/escape-up-2.wav": {
+      "source": "499773",
+      "sha256": "a7c620e19dc8f0afc73219c3c5dc64d54cb606b05c9b95b6bc0cc2840c475ffc"
+    },
+    "apps/website/public/audio/brown/escape-up-3.wav": {
+      "source": "499773",
+      "sha256": "8ee24fa83f04a095fa304d35937d4b34038bdfb5c342403c7fe1983114332117"
+    },
+    "apps/website/public/audio/brown/escape-up-4.wav": {
+      "source": "499773",
+      "sha256": "2e4739ccc6100be54601eac8a500f789efd5fe55291837286b6e1e9df30913a5"
+    },
+    "apps/website/public/audio/brown/function-down-1.wav": {
+      "source": "499773",
+      "sha256": "4158a51a88df746c779525025341fec3255973ac0206e37000b022f7f63af6e2"
+    },
+    "apps/website/public/audio/brown/function-down-2.wav": {
+      "source": "499773",
+      "sha256": "bcd644c43b641727abe618802652f0642d4518b92fcaa27cc3a9c35d404045ef"
+    },
+    "apps/website/public/audio/brown/function-down-3.wav": {
+      "source": "499773",
+      "sha256": "e0223412df2d19d9e3070d2457573129f56906128456792611d6a4a263d820e6"
+    },
+    "apps/website/public/audio/brown/function-down-4.wav": {
+      "source": "499773",
+      "sha256": "6f9c2cb2c8bca5eb0fbaee0b00cc78dd2612284e3fb743ad00e16d9305612649"
+    },
+    "apps/website/public/audio/brown/function-up-1.wav": {
+      "source": "499773",
+      "sha256": "3c8facb996a1ee1a569c01964c8287defcede3ca1f5b2aba173675a531d102f8"
+    },
+    "apps/website/public/audio/brown/function-up-2.wav": {
+      "source": "499773",
+      "sha256": "962309e5d9d8be0a9d94c49f1a7e62f3ceb8358c9b5c750e36230a2905c63bc2"
+    },
+    "apps/website/public/audio/brown/function-up-3.wav": {
+      "source": "499773",
+      "sha256": "cfb80c3b6386d237f05d2f32025237b7ae75d6e552e9dab26ef9602ab73540d5"
+    },
+    "apps/website/public/audio/brown/function-up-4.wav": {
+      "source": "499773",
+      "sha256": "818afd209b17a51e2bb7eb71076d5300330c7fb50e76313c4b37cb8c8b796747"
+    },
+    "apps/website/public/audio/brown/shift-down-1.wav": {
+      "source": "499773",
+      "sha256": "e535d64d80051d8d739e795ab0384d36c8f6f9596476519152fee0f753d8766d"
+    },
+    "apps/website/public/audio/brown/shift-down-2.wav": {
+      "source": "499773",
+      "sha256": "e0bdbcf57f7bc6e40d6cbe251ae0cb84f32eea57a3c9f710571c385aacab6244"
+    },
+    "apps/website/public/audio/brown/shift-down-3.wav": {
+      "source": "499773",
+      "sha256": "19398df4e07104e33f0bb5368245d4f604ea83983b7e0b23ccbbc4239004b955"
+    },
+    "apps/website/public/audio/brown/shift-down-4.wav": {
+      "source": "499773",
+      "sha256": "4ade3ce576aa48d341087f0670e7dcd1073482255c10595ff454fa5235d76218"
+    },
+    "apps/website/public/audio/brown/shift-up-1.wav": {
+      "source": "499773",
+      "sha256": "c8c0793aac61885838617c4a67a23fa64006931f016fd6fb92ee5031969273b5"
+    },
+    "apps/website/public/audio/brown/shift-up-2.wav": {
+      "source": "499773",
+      "sha256": "68132da3333a54b89c6c4e63bb500e71327ef91e4e56e45da98694008e9c7ef2"
+    },
+    "apps/website/public/audio/brown/shift-up-3.wav": {
+      "source": "499773",
+      "sha256": "711dc49c8f1af661b1dc11ccf5814052efcb288154194135d9f216169fc8aa93"
+    },
+    "apps/website/public/audio/brown/shift-up-4.wav": {
+      "source": "499773",
+      "sha256": "6490a5ce63032034ee95f62b65663110e4fb3a309bdad25d0303f2291b338674"
+    },
+    "apps/website/public/audio/brown/space-down-1.wav": {
+      "source": "499773",
+      "sha256": "61812bdedcbca9d50a73eb89b7167de4500b6fde1c0934a9f904b63e79bea87b"
+    },
+    "apps/website/public/audio/brown/space-down-2.wav": {
+      "source": "499773",
+      "sha256": "5e36f11b47a2ebea62d6068b654de7ab57d5a530b10d869f3d0bc6505cd6c9c4"
+    },
+    "apps/website/public/audio/brown/space-down-3.wav": {
+      "source": "499773",
+      "sha256": "b64e1b0d65b64cf1a038ab2bf014d68f86dc7a90a1cc9f50bc237eb49302ba89"
+    },
+    "apps/website/public/audio/brown/space-down-4.wav": {
+      "source": "499773",
+      "sha256": "26caef3b36273157976a3b9a3cfd79c58f8a7adec0409632c1982b9cd114f63c"
+    },
+    "apps/website/public/audio/brown/space-up-1.wav": {
+      "source": "499773",
+      "sha256": "c114b758c90ab67f9bdaa28ab1f36a4c893938b9ec4f9a0fc3f7d2c511553bb4"
+    },
+    "apps/website/public/audio/brown/space-up-2.wav": {
+      "source": "499773",
+      "sha256": "bdf1b213564964de764c6ee90445cbb09930dfe41dfec5d9ed5565f2d87fe608"
+    },
+    "apps/website/public/audio/brown/space-up-3.wav": {
+      "source": "499773",
+      "sha256": "daf356ad48cbefd87d1ad2e1337f1538c75caf473f7c4577c7d1b86c395226a4"
+    },
+    "apps/website/public/audio/brown/space-up-4.wav": {
+      "source": "499773",
+      "sha256": "a1c46d5c2290ade78bacf96d8171c83433b5f499f27b851c398952a05372bfc1"
+    },
+    "apps/website/public/audio/brown/tab-down-1.wav": {
+      "source": "499773",
+      "sha256": "e6629670979dd5367ad163ebacab97b720c992ed18fec98735078c55beb0469c"
+    },
+    "apps/website/public/audio/brown/tab-down-2.wav": {
+      "source": "499773",
+      "sha256": "11c0cac007e9114ce22dd7594c4465a78ada6276ade78f2bf80eeb4b47ac160c"
+    },
+    "apps/website/public/audio/brown/tab-down-3.wav": {
+      "source": "499773",
+      "sha256": "0faabbe07f328dc2a457957ae189ce709e4e70496b5658146513cb3a51afca1e"
+    },
+    "apps/website/public/audio/brown/tab-down-4.wav": {
+      "source": "499773",
+      "sha256": "42062ddd0a21ea6759f1d308a9f7765222a8de86ad26848ff5929d6d8680c024"
+    },
+    "apps/website/public/audio/brown/tab-up-1.wav": {
+      "source": "499773",
+      "sha256": "b9e7ee4d81f9498e3cd8fe3417de6dad3defd29072a9cf723e0fc3148c175031"
+    },
+    "apps/website/public/audio/brown/tab-up-2.wav": {
+      "source": "499773",
+      "sha256": "550118f917ebf03d700ec52ce806f7df8da52025243b995d59db66afe2229448"
+    },
+    "apps/website/public/audio/brown/tab-up-3.wav": {
+      "source": "499773",
+      "sha256": "9e321d28d90d73d3677da3d3e4900bbabf04d8ecc50dd85f64276abbdca2f73d"
+    },
+    "apps/website/public/audio/brown/tab-up-4.wav": {
+      "source": "499773",
+      "sha256": "da563615d7aa18f2b3040a0bd3291d81c1949f9a0ca1805221f402468d028041"
+    },
+    "soundpacks/panda/bank.ktb": {
+      "source": "546167",
+      "sha256": "ff7f9a63c0174078fb5e838fc82088366c0537546cae55922776862f1e122e4c"
+    },
+    "apps/website/public/audio/panda/arrows-down-1.wav": {
+      "source": "546167",
+      "sha256": "c796ee777a182e6347b1d2f2dfc8743fbdd7a10adc93960e78cdf53d6fcf29b9"
+    },
+    "apps/website/public/audio/panda/arrows-down-2.wav": {
+      "source": "546167",
+      "sha256": "7458234f587dea7769136602f902c84352385c36fb09a2d331d9e9de3cafade3"
+    },
+    "apps/website/public/audio/panda/arrows-down-3.wav": {
+      "source": "546167",
+      "sha256": "018bc04f9ec3251f7aa84323a8deeec6954b77bc31f32828fd7b3e8c49a61fbf"
+    },
+    "apps/website/public/audio/panda/arrows-down-4.wav": {
+      "source": "546167",
+      "sha256": "cd82558ffe48dc26b3cca2c5d0167468b44f16e3d1442f765116efb5d0343b2a"
+    },
+    "apps/website/public/audio/panda/arrows-up-1.wav": {
+      "source": "546167",
+      "sha256": "af4252aebc3b9577424dabdc753dbf1dea1e575bc423a33117923e35da015c3b"
+    },
+    "apps/website/public/audio/panda/arrows-up-2.wav": {
+      "source": "546167",
+      "sha256": "0d9f176b172f78af3d8b8b67468e0e7d31d9d756fd0e558191f8a8ba28d6ca77"
+    },
+    "apps/website/public/audio/panda/arrows-up-3.wav": {
+      "source": "546167",
+      "sha256": "6b2ea4d2427692b240328add052ba92e2acced8fd07c1c800c7aceb625a4459a"
+    },
+    "apps/website/public/audio/panda/arrows-up-4.wav": {
+      "source": "546167",
+      "sha256": "0394ad6144f4b983ed1fa005e8680bc78576a4545a007bd2d60e97666deb681b"
+    },
+    "apps/website/public/audio/panda/backspace-down-1.wav": {
+      "source": "546167",
+      "sha256": "8d762e014ca7effa47b5bd6e0fdbebc7818c89a7dec0ca305f6611044ee4dbe9"
+    },
+    "apps/website/public/audio/panda/backspace-down-2.wav": {
+      "source": "546167",
+      "sha256": "422e0e18165fb3bc1e04aa66c2ebf05e7e5b3d7fbab9fab34d871aabc6e87b8d"
+    },
+    "apps/website/public/audio/panda/backspace-down-3.wav": {
+      "source": "546167",
+      "sha256": "0c41392cdd793098ed4be98ce83dc320bcb98469df8506815d90d11f1817614a"
+    },
+    "apps/website/public/audio/panda/backspace-down-4.wav": {
+      "source": "546167",
+      "sha256": "b99e8667d1c64d85269af10b34ffa1ffadf8692e00cbcfd0e4d244aef1c31bdb"
+    },
+    "apps/website/public/audio/panda/backspace-up-1.wav": {
+      "source": "546167",
+      "sha256": "e3230ee086cdcd4a0978d9a580b59d9016ff0756cabd253404d47b3acf419f08"
+    },
+    "apps/website/public/audio/panda/backspace-up-2.wav": {
+      "source": "546167",
+      "sha256": "64a4936a7f2f765f39aafa152a44954b2d1ba50b5e9ece0a9ef42c8c699a732f"
+    },
+    "apps/website/public/audio/panda/backspace-up-3.wav": {
+      "source": "546167",
+      "sha256": "61217ee97077821d63a729c4778379b15f2b7e9578704f0410086b28389abaa8"
+    },
+    "apps/website/public/audio/panda/backspace-up-4.wav": {
+      "source": "546167",
+      "sha256": "7436953a1bb11026d9f544947c02421501667a33f08634807dab7d80d86ef136"
+    },
+    "apps/website/public/audio/panda/default-down-1.wav": {
+      "source": "546167",
+      "sha256": "13f2caa09b85b83ac8732fcaf4c9c0e21c4a93f62fdc70538cd2a0f11c13f60e"
+    },
+    "apps/website/public/audio/panda/default-down-2.wav": {
+      "source": "546167",
+      "sha256": "83686e830ee9838c049b084f14700c41beac3e724755b3ffb7d01525138ba122"
+    },
+    "apps/website/public/audio/panda/default-down-3.wav": {
+      "source": "546167",
+      "sha256": "e5bec8a1228f7465ffe9ceed69f7c1625caf49516c35833e60c8c45bf7452169"
+    },
+    "apps/website/public/audio/panda/default-down-4.wav": {
+      "source": "546167",
+      "sha256": "b0ab00d2431096405d94887a47c5b12b766dc6e83cd6ad3350e91f0bc9b57232"
+    },
+    "apps/website/public/audio/panda/default-up-1.wav": {
+      "source": "546167",
+      "sha256": "2610b78f2da241859af863a80be1a06748c870f6a69c9ff2e0396e96043cc0ac"
+    },
+    "apps/website/public/audio/panda/default-up-2.wav": {
+      "source": "546167",
+      "sha256": "80e758b07109967863a40e5e10dbf9d9e7a27fe0e289a4e2f7217b8384791ed8"
+    },
+    "apps/website/public/audio/panda/default-up-3.wav": {
+      "source": "546167",
+      "sha256": "1728814d594a48177e17b523c617d637f93352cd53f4f6832f0b8c29c8c1059a"
+    },
+    "apps/website/public/audio/panda/default-up-4.wav": {
+      "source": "546167",
+      "sha256": "a3c55e93956a0d2b185c9fbec7df7f00d56e840d3c9cf6ffd214051d90a5662c"
+    },
+    "apps/website/public/audio/panda/enter-down-1.wav": {
+      "source": "546167",
+      "sha256": "cd225f6c2ab9b308ab767bff878b36b61c9abf5e8f8c010f76f00cbe1633e019"
+    },
+    "apps/website/public/audio/panda/enter-down-2.wav": {
+      "source": "546167",
+      "sha256": "620fb575fc3db98ea39e18af40624ae7b0b485f913dc74f4883acfb439de9946"
+    },
+    "apps/website/public/audio/panda/enter-down-3.wav": {
+      "source": "546167",
+      "sha256": "ea40957700bf176fddbef60885fb9f6d984a50e3f25925eecab9ddf1327b05c7"
+    },
+    "apps/website/public/audio/panda/enter-down-4.wav": {
+      "source": "546167",
+      "sha256": "187c9e07085be7e466026b9de4bbbdf28f4456bd2fc082eb439a417d2e7d0eab"
+    },
+    "apps/website/public/audio/panda/enter-up-1.wav": {
+      "source": "546167",
+      "sha256": "156331785f58ff6ce661063b5cb6ea9f2e2287802ab59037faf918d6b605017a"
+    },
+    "apps/website/public/audio/panda/enter-up-2.wav": {
+      "source": "546167",
+      "sha256": "e123fc3dc8708edc7cc60afe62325655c7eb82bcd6d592938b9e1985e163ebad"
+    },
+    "apps/website/public/audio/panda/enter-up-3.wav": {
+      "source": "546167",
+      "sha256": "31493e13b3c93a471493132bd073914a55fd9eb78440b5b6e172f48b5071b35b"
+    },
+    "apps/website/public/audio/panda/enter-up-4.wav": {
+      "source": "546167",
+      "sha256": "62a38101ab7e9b797670542bf4716a1e2975144dd0c81b09d2dbe746910485aa"
+    },
+    "apps/website/public/audio/panda/escape-down-1.wav": {
+      "source": "546167",
+      "sha256": "967d222c075a9c034d362fd108ed6729ad97d6145ab3581d11c763b5854b633f"
+    },
+    "apps/website/public/audio/panda/escape-down-2.wav": {
+      "source": "546167",
+      "sha256": "889efa6fe7f1776a4c60f1ab429068b1a67c0be51c0d62c59a90df7c80f41759"
+    },
+    "apps/website/public/audio/panda/escape-down-3.wav": {
+      "source": "546167",
+      "sha256": "56c49d6c5e3fd8e6b1a3a50e4f43e91c4d4a1e430f1169d06f2424a79d75e70e"
+    },
+    "apps/website/public/audio/panda/escape-down-4.wav": {
+      "source": "546167",
+      "sha256": "b8daf3ba9c3c63b501abd763345897658e080923b6716a98a02b192b8df60663"
+    },
+    "apps/website/public/audio/panda/escape-up-1.wav": {
+      "source": "546167",
+      "sha256": "fc0a421175f1d797f6333e6fe8828ed1a2f694c2ef13ef917dd58cc122fa752d"
+    },
+    "apps/website/public/audio/panda/escape-up-2.wav": {
+      "source": "546167",
+      "sha256": "063a6bac2eff8465dd662713e69d7a87ba30eaca4a01a2f8824f4f40e42e054f"
+    },
+    "apps/website/public/audio/panda/escape-up-3.wav": {
+      "source": "546167",
+      "sha256": "a535895e53f4d156749764a2963861b8c5a43eb91289a8805a47712264ce6307"
+    },
+    "apps/website/public/audio/panda/escape-up-4.wav": {
+      "source": "546167",
+      "sha256": "ec3e747bffb40b19bf02e2e402364291bc69294c34b78db70105d8a6984e7c08"
+    },
+    "apps/website/public/audio/panda/function-down-1.wav": {
+      "source": "546167",
+      "sha256": "b708efa3fc71b23eb2f8ab46943a9768cf89b2769c9ddd0d7ca81b72925c9d5a"
+    },
+    "apps/website/public/audio/panda/function-down-2.wav": {
+      "source": "546167",
+      "sha256": "871ace773ba2df2a0907bf8aaf428c2a63fa654ede7c110b3f390348b47dee75"
+    },
+    "apps/website/public/audio/panda/function-down-3.wav": {
+      "source": "546167",
+      "sha256": "451781c13db3da9531d3bbbf6d63b971244be46dcf4f20fd707e82ed6eb3214e"
+    },
+    "apps/website/public/audio/panda/function-down-4.wav": {
+      "source": "546167",
+      "sha256": "ed83fe251b91f33ad317d54535527541aab98a097f2c8d709c061a784458af0c"
+    },
+    "apps/website/public/audio/panda/function-up-1.wav": {
+      "source": "546167",
+      "sha256": "87c3a173ed5b3d034ef535d6b9997390c8de837c74bad8ab9ddcfc7df62a09e7"
+    },
+    "apps/website/public/audio/panda/function-up-2.wav": {
+      "source": "546167",
+      "sha256": "5ad85a0efd2738be93f8dec3de07c9e607e9aacf41dbe6af5b0ed59dd53dd204"
+    },
+    "apps/website/public/audio/panda/function-up-3.wav": {
+      "source": "546167",
+      "sha256": "9800346fe122679ff108904f68957059d8313206d3df9c954adda8c8a213de66"
+    },
+    "apps/website/public/audio/panda/function-up-4.wav": {
+      "source": "546167",
+      "sha256": "fcfebaa72adf42fcbb5e901f38620faf66b30ab5628950c2783ee00fb57b21a9"
+    },
+    "apps/website/public/audio/panda/shift-down-1.wav": {
+      "source": "546167",
+      "sha256": "e594a8883f4deb513422fb8a70b228f286dc908b9e10d9fb59188de4f28e2208"
+    },
+    "apps/website/public/audio/panda/shift-down-2.wav": {
+      "source": "546167",
+      "sha256": "434a1e80550c2a009a0a015b70e4056dc22926c7f463adca16763493f55f4259"
+    },
+    "apps/website/public/audio/panda/shift-down-3.wav": {
+      "source": "546167",
+      "sha256": "acc267112a375e8c233625c1858e0cc745dac1419b1fad96dfa3d108e5d8914f"
+    },
+    "apps/website/public/audio/panda/shift-down-4.wav": {
+      "source": "546167",
+      "sha256": "c054062366b31501ac95cf0fff9e73b5059b7a694797da0531aff04bd02a6cb0"
+    },
+    "apps/website/public/audio/panda/shift-up-1.wav": {
+      "source": "546167",
+      "sha256": "33d705b366ef91b63397498ed486d1a7d738fa2609f2a97e0129adc30fe11e35"
+    },
+    "apps/website/public/audio/panda/shift-up-2.wav": {
+      "source": "546167",
+      "sha256": "83e83e414940d38e2b5dfddc14c5e9307c61ad1cc4f28d8fd31dae7b10aeba12"
+    },
+    "apps/website/public/audio/panda/shift-up-3.wav": {
+      "source": "546167",
+      "sha256": "26a42c303fac21cd330162e65b484f166f46344848bb849c8537aec963b00ccd"
+    },
+    "apps/website/public/audio/panda/shift-up-4.wav": {
+      "source": "546167",
+      "sha256": "39ac9633e5f4431f4aa5980001d5f7e4403be6fc0a7d5df78fc3924e7de56026"
+    },
+    "apps/website/public/audio/panda/space-down-1.wav": {
+      "source": "546167",
+      "sha256": "154dbc8cd1bb2c4390a8f8d17809fb7a3878e1e7f92e820933212be5708b0d56"
+    },
+    "apps/website/public/audio/panda/space-down-2.wav": {
+      "source": "546167",
+      "sha256": "8db2d74577fc1743b1b83e9987d373c812da05fadde5131bbbe92bcfc4b13af5"
+    },
+    "apps/website/public/audio/panda/space-down-3.wav": {
+      "source": "546167",
+      "sha256": "2dc8a6648a20ab60a3a1f5fa69b3ab45cee9364358503a628be7cc8b57494ade"
+    },
+    "apps/website/public/audio/panda/space-down-4.wav": {
+      "source": "546167",
+      "sha256": "957b917b395aaf20452459728ddb0d57bc70b90b8078d59f19d27284208dba51"
+    },
+    "apps/website/public/audio/panda/space-up-1.wav": {
+      "source": "546167",
+      "sha256": "e2777e8866c17c14190daa58b3ff9ae597b06acec1ad8c03e2c20a5b78ff6b30"
+    },
+    "apps/website/public/audio/panda/space-up-2.wav": {
+      "source": "546167",
+      "sha256": "b05ca121097fdc888c8b192afd9591a2b1fd7bdddbb288079fedce52b9095b13"
+    },
+    "apps/website/public/audio/panda/space-up-3.wav": {
+      "source": "546167",
+      "sha256": "b1fce795d57266f6d2a4860f878e2765cc7ee2c5ab0aa0e1384cc1d2277521e6"
+    },
+    "apps/website/public/audio/panda/space-up-4.wav": {
+      "source": "546167",
+      "sha256": "d54f09e757ee2d4f518e348f8e07e608b536084694c609fc95604ad38879a873"
+    },
+    "apps/website/public/audio/panda/tab-down-1.wav": {
+      "source": "546167",
+      "sha256": "0b23b4ff1566057557cd8668ea8026b7122f5554797a1ff31237ffbd152157bb"
+    },
+    "apps/website/public/audio/panda/tab-down-2.wav": {
+      "source": "546167",
+      "sha256": "6bdfd3ae177d8cb2f7b73cad3ec6683ba54198f46a409cdf289fb69e9ecdf5a8"
+    },
+    "apps/website/public/audio/panda/tab-down-3.wav": {
+      "source": "546167",
+      "sha256": "cf7efeaf89c5830ac708fbc4b284c938f391f67d148ea9980e1298bebde84e45"
+    },
+    "apps/website/public/audio/panda/tab-down-4.wav": {
+      "source": "546167",
+      "sha256": "1b1968b29d3ae9615d1e90a98e86122a2a757281b590e6fb3788378f9911dc0f"
+    },
+    "apps/website/public/audio/panda/tab-up-1.wav": {
+      "source": "546167",
+      "sha256": "61e445a30531e565b4119558891a7ba8d85f84417823f258ffe2247a016384d4"
+    },
+    "apps/website/public/audio/panda/tab-up-2.wav": {
+      "source": "546167",
+      "sha256": "f4a804c762acbf25f9b800e2141e731e4e2d52de69bd3199f3026902b2da4b97"
+    },
+    "apps/website/public/audio/panda/tab-up-3.wav": {
+      "source": "546167",
+      "sha256": "1d0a49e08008e387591d086bede7e59f6be58752776a7cd4b123b60455429b99"
+    },
+    "apps/website/public/audio/panda/tab-up-4.wav": {
+      "source": "546167",
+      "sha256": "8fbae43f86708762de5adc3f4cfd245a02cddbaf3423868836fd93f61077af42"
+    },
+    "soundpacks/hako-violet/bank.ktb": {
+      "source": "546167",
+      "sha256": "133babb3cac88c0c1fb86d0d2bee99b4e0765bc2365526d38ffe3a2df1445455"
+    },
+    "apps/website/public/audio/hako-violet/arrows-down-1.wav": {
+      "source": "546167",
+      "sha256": "5664e83ef1beeca3f4ec5eed310cfa22c3ead0a158a3e5c56eabf46f2af24413"
+    },
+    "apps/website/public/audio/hako-violet/arrows-down-2.wav": {
+      "source": "546167",
+      "sha256": "c81978127cd8e21db568afdeae01320d04efc8dae9990264a49a493d74b7ad12"
+    },
+    "apps/website/public/audio/hako-violet/arrows-down-3.wav": {
+      "source": "546167",
+      "sha256": "69f1d06689ba4666a575190e34f5df9ecddb902358ebf86f6d43fb22db52bff3"
+    },
+    "apps/website/public/audio/hako-violet/arrows-down-4.wav": {
+      "source": "546167",
+      "sha256": "50e1461074ddb41b83e3c372d9dbce8aaa36c8e35994a415f6a4ac953f7af846"
+    },
+    "apps/website/public/audio/hako-violet/arrows-up-1.wav": {
+      "source": "546167",
+      "sha256": "2d350e3fb7fd3939a100ac5decddd39c04812aaea5f1d1819c4ef0d2c05f5a99"
+    },
+    "apps/website/public/audio/hako-violet/arrows-up-2.wav": {
+      "source": "546167",
+      "sha256": "c33162255aebfed3056fdf1f6ee9b9f2ae79340e0d7146f28d1c2b6733efc9e7"
+    },
+    "apps/website/public/audio/hako-violet/arrows-up-3.wav": {
+      "source": "546167",
+      "sha256": "fffa25d60a89ce5155310b88eacda5bc6a1ea6bd6ebe7676cb4d66545089bc94"
+    },
+    "apps/website/public/audio/hako-violet/arrows-up-4.wav": {
+      "source": "546167",
+      "sha256": "92ab22bd48b891b12523e3b6e9bb953302f7617834cdeb3f7cb522a10d5a79d2"
+    },
+    "apps/website/public/audio/hako-violet/backspace-down-1.wav": {
+      "source": "546167",
+      "sha256": "e24d2a78cee59c316502db1c77ed16490076dce922dc198e641ee0fbf751f274"
+    },
+    "apps/website/public/audio/hako-violet/backspace-down-2.wav": {
+      "source": "546167",
+      "sha256": "d6bd121f0a5abc5ed919b6decc64d9d8e3ffe87b7c5a5a1349891a3237ad9ac1"
+    },
+    "apps/website/public/audio/hako-violet/backspace-down-3.wav": {
+      "source": "546167",
+      "sha256": "b5e65c7e0034e46af4b4420f348a1b692f0cec266f10e6bddfddac94e09969d8"
+    },
+    "apps/website/public/audio/hako-violet/backspace-down-4.wav": {
+      "source": "546167",
+      "sha256": "6555d69bc1984d78775d42d42530396e30e7f9f82c0fb47b15892d7168135930"
+    },
+    "apps/website/public/audio/hako-violet/backspace-up-1.wav": {
+      "source": "546167",
+      "sha256": "8049221912bce7d11286a350e3e2fcde895416b88d94f13e023dce61a251d822"
+    },
+    "apps/website/public/audio/hako-violet/backspace-up-2.wav": {
+      "source": "546167",
+      "sha256": "f6b164841403e1a14a38d9da2da0c7d741ca002481c4d4dde7329752724537da"
+    },
+    "apps/website/public/audio/hako-violet/backspace-up-3.wav": {
+      "source": "546167",
+      "sha256": "f1e147c1ea5784f8ba20bcc7636d96a97e7deb2d2813e18b0a81f45a5e00b5f0"
+    },
+    "apps/website/public/audio/hako-violet/backspace-up-4.wav": {
+      "source": "546167",
+      "sha256": "3662fa48eb968506c4c52c404a98f32545181f1fa82f9efba0af0caf08583a61"
+    },
+    "apps/website/public/audio/hako-violet/default-down-1.wav": {
+      "source": "546167",
+      "sha256": "33a8345619f3a8d123ea007f9793beecb36f676caa149092fb4964711a0c359d"
+    },
+    "apps/website/public/audio/hako-violet/default-down-2.wav": {
+      "source": "546167",
+      "sha256": "6aeb9e1da62adecb6c59c3ea9c840df756bb69331c54ed10348cb1a72eb10204"
+    },
+    "apps/website/public/audio/hako-violet/default-down-3.wav": {
+      "source": "546167",
+      "sha256": "19462e2372abd12aa206ba47c8d633a19fe514b064150b2a7a56477a85edeb48"
+    },
+    "apps/website/public/audio/hako-violet/default-down-4.wav": {
+      "source": "546167",
+      "sha256": "91e56a934e8b66a4a81b9f2d3aa3b3d856f7f2d59a3e3de0c7ab289a2997e3d9"
+    },
+    "apps/website/public/audio/hako-violet/default-up-1.wav": {
+      "source": "546167",
+      "sha256": "e54bb59eea828010608cd0458a4ccfdb77b5edf59ff293a193b4e05651a3a37a"
+    },
+    "apps/website/public/audio/hako-violet/default-up-2.wav": {
+      "source": "546167",
+      "sha256": "0a1da406d95e55819f0151261df159faf9ab07124423dc599901db8c7de106f6"
+    },
+    "apps/website/public/audio/hako-violet/default-up-3.wav": {
+      "source": "546167",
+      "sha256": "847502aa50c4b6d3e10b3c207d6b6cdb7d0f850d91bdcc5b5844601c895f49ca"
+    },
+    "apps/website/public/audio/hako-violet/default-up-4.wav": {
+      "source": "546167",
+      "sha256": "af9be8413b908c47f109409dbf0c589a1ba7918eda09fa7d069f3e79cf63b430"
+    },
+    "apps/website/public/audio/hako-violet/enter-down-1.wav": {
+      "source": "546167",
+      "sha256": "2e8233d945764f174f05d0e73432fc7f666ca8885e3842dbc895b1e461250f27"
+    },
+    "apps/website/public/audio/hako-violet/enter-down-2.wav": {
+      "source": "546167",
+      "sha256": "1f012511bda286d9d19622441ec37ad59ce4e247f6faf157d10ec90a0d7b8ed4"
+    },
+    "apps/website/public/audio/hako-violet/enter-down-3.wav": {
+      "source": "546167",
+      "sha256": "1881fc128fd51406256c595fe8ef922b251658afbf23607ef86cf895e75800e3"
+    },
+    "apps/website/public/audio/hako-violet/enter-down-4.wav": {
+      "source": "546167",
+      "sha256": "6971b7441844dcf79037223a481213a49d6a4fe0a8bb61730d73ea638561b153"
+    },
+    "apps/website/public/audio/hako-violet/enter-up-1.wav": {
+      "source": "546167",
+      "sha256": "09d4e9065b60c90f5414a881963b08aa0d7e99e4dbe4e85e9f7c01ab1b39e331"
+    },
+    "apps/website/public/audio/hako-violet/enter-up-2.wav": {
+      "source": "546167",
+      "sha256": "466cc3aeedf00eeb75f9d487a20593b1298d349ee1e76d4d92b274f410da22e7"
+    },
+    "apps/website/public/audio/hako-violet/enter-up-3.wav": {
+      "source": "546167",
+      "sha256": "a1a98552c2ed632889804f69d9c2ccef68fc2ed35d53af35248ac9e4f1589052"
+    },
+    "apps/website/public/audio/hako-violet/enter-up-4.wav": {
+      "source": "546167",
+      "sha256": "7e09806a6ce84defeca2c3bc0d158215745fb382271064d7efe4bc1fa44c5ba1"
+    },
+    "apps/website/public/audio/hako-violet/escape-down-1.wav": {
+      "source": "546167",
+      "sha256": "2705ad8f28bea1faee9c2ae17948f0b858786b64ab59c7c782a110a175adaf04"
+    },
+    "apps/website/public/audio/hako-violet/escape-down-2.wav": {
+      "source": "546167",
+      "sha256": "73e19499c8cecf23cfdecba9a3da6df1eb13372911291f8426211e9a08719df9"
+    },
+    "apps/website/public/audio/hako-violet/escape-down-3.wav": {
+      "source": "546167",
+      "sha256": "7263f974b8c5b9be260c1e74d6c18fe3b866c3e92ce400861249986b558e119e"
+    },
+    "apps/website/public/audio/hako-violet/escape-down-4.wav": {
+      "source": "546167",
+      "sha256": "242753c65f314ed9ff91016e1655c8aeaa176d9367fcc68cf374c8c30b6c5786"
+    },
+    "apps/website/public/audio/hako-violet/escape-up-1.wav": {
+      "source": "546167",
+      "sha256": "6f91408be204d3bd4fb14e74abb4f15477960eb1193481e5e0e197e5880c7254"
+    },
+    "apps/website/public/audio/hako-violet/escape-up-2.wav": {
+      "source": "546167",
+      "sha256": "49a130d19f4b578cf5833a98a64a5afb199e15124aaf095617fbd283f5e027a0"
+    },
+    "apps/website/public/audio/hako-violet/escape-up-3.wav": {
+      "source": "546167",
+      "sha256": "a7bbff44e278f386edb03ea0963ca3a252ee076d42671462e5297eb0e7291daf"
+    },
+    "apps/website/public/audio/hako-violet/escape-up-4.wav": {
+      "source": "546167",
+      "sha256": "478718fd048f495ca0b2a22ce479d6a6f60c25ceff2c145bd95bad50511b74ed"
+    },
+    "apps/website/public/audio/hako-violet/function-down-1.wav": {
+      "source": "546167",
+      "sha256": "bf78d9c7dcbca1e3c4fd4893f97ed9fb3c7d1c5490997b19c70c8766937526dd"
+    },
+    "apps/website/public/audio/hako-violet/function-down-2.wav": {
+      "source": "546167",
+      "sha256": "5b1cc1c27e25a394a7977b85e38321cc793ab4ef78e0b6650781793e7541636c"
+    },
+    "apps/website/public/audio/hako-violet/function-down-3.wav": {
+      "source": "546167",
+      "sha256": "aff14e70b0f206400d352a83fd4fed29271e91c5a1c949fa860ccb891cec16f8"
+    },
+    "apps/website/public/audio/hako-violet/function-down-4.wav": {
+      "source": "546167",
+      "sha256": "fc90ca2effa11050eca403256253020ddddd41240aa77dd6c8ac4549fe283e03"
+    },
+    "apps/website/public/audio/hako-violet/function-up-1.wav": {
+      "source": "546167",
+      "sha256": "8642b3acc93e5c0845385db37941ff5764fe5dd49d6a411ac78e3797c17eb220"
+    },
+    "apps/website/public/audio/hako-violet/function-up-2.wav": {
+      "source": "546167",
+      "sha256": "fb133c6e161c02671c96292dd941e48da7540b82a86a3e4851e1b958f07877c5"
+    },
+    "apps/website/public/audio/hako-violet/function-up-3.wav": {
+      "source": "546167",
+      "sha256": "7ec148f017ef1d7b2d818aaa1f936d0a1e5bebef3ece0cbe883d27ea6d2b6de5"
+    },
+    "apps/website/public/audio/hako-violet/function-up-4.wav": {
+      "source": "546167",
+      "sha256": "053da44835cb5b9f17a41d56c42829c1fd04e8fb8df9bd764b992e6fd25f15a6"
+    },
+    "apps/website/public/audio/hako-violet/shift-down-1.wav": {
+      "source": "546167",
+      "sha256": "50e08a52a68793262edd960449374223af86523349467714668e193e327a57ce"
+    },
+    "apps/website/public/audio/hako-violet/shift-down-2.wav": {
+      "source": "546167",
+      "sha256": "aea6a3d71404990b3d2f3741d0a52bbceb7a1078bdb3188ddededa3a94321cf2"
+    },
+    "apps/website/public/audio/hako-violet/shift-down-3.wav": {
+      "source": "546167",
+      "sha256": "a8a555ab2b240d24822c62412538c11faf20ca53c55705c000fc0ac9778a9e0f"
+    },
+    "apps/website/public/audio/hako-violet/shift-down-4.wav": {
+      "source": "546167",
+      "sha256": "6ee5e99656be8250e9b6571e3f56f147c138fd7c195f23c965a28d1c0873d818"
+    },
+    "apps/website/public/audio/hako-violet/shift-up-1.wav": {
+      "source": "546167",
+      "sha256": "477c105a47e57e577ece843fbc562eea080f554cb0d45f250c54d3052433b947"
+    },
+    "apps/website/public/audio/hako-violet/shift-up-2.wav": {
+      "source": "546167",
+      "sha256": "c0d6a692e2687cd214b5d1fa0ea2e841df19bb41e1c72f2db987d09871e7ddcb"
+    },
+    "apps/website/public/audio/hako-violet/shift-up-3.wav": {
+      "source": "546167",
+      "sha256": "601353202e3f5f5237198344b21258dbb8df2bce36e6d26bbfd03115966e6768"
+    },
+    "apps/website/public/audio/hako-violet/shift-up-4.wav": {
+      "source": "546167",
+      "sha256": "d1dc00727d6132d5854d3cb4b027ef5bcabb5075488ac35ca285a4314e6d4e86"
+    },
+    "apps/website/public/audio/hako-violet/space-down-1.wav": {
+      "source": "546167",
+      "sha256": "55b06e11a5be0a883b3318ae324cc3035035aeef0b6224f32d5555c0f3afe1c3"
+    },
+    "apps/website/public/audio/hako-violet/space-down-2.wav": {
+      "source": "546167",
+      "sha256": "72e662a4ee79154b40955db91c8982043812e0d20ff1a5c17fc681738e86d924"
+    },
+    "apps/website/public/audio/hako-violet/space-down-3.wav": {
+      "source": "546167",
+      "sha256": "a4a81f70f59c1a6d2c99156a42efab4f1bc69acfe580742a3351f27e278247aa"
+    },
+    "apps/website/public/audio/hako-violet/space-down-4.wav": {
+      "source": "546167",
+      "sha256": "76a69e4f9aaba852725d90e595b2ff3e30435c3b1da0fafba63df95d6c2880cd"
+    },
+    "apps/website/public/audio/hako-violet/space-up-1.wav": {
+      "source": "546167",
+      "sha256": "9b86c5908b1a414ceb76cd976c3208ca8aba6625347ddceebfdc52eb17b230ee"
+    },
+    "apps/website/public/audio/hako-violet/space-up-2.wav": {
+      "source": "546167",
+      "sha256": "b167ac5b45a185871431da192e24689d6b1ed84ee3610c573b9664efa4a7bf71"
+    },
+    "apps/website/public/audio/hako-violet/space-up-3.wav": {
+      "source": "546167",
+      "sha256": "858e5bb206592b0978cbbda198ac3d13dce59d5abe300f3caec1fd81cb3af4c0"
+    },
+    "apps/website/public/audio/hako-violet/space-up-4.wav": {
+      "source": "546167",
+      "sha256": "fb124b899a036ce0b6bc2bdff18c94aacfde062a85868df675a23028d1fc20e1"
+    },
+    "apps/website/public/audio/hako-violet/tab-down-1.wav": {
+      "source": "546167",
+      "sha256": "4c61824f89e217530e8cca4845e45ab4c9f2eccb6f4ec636dfd65d1155820419"
+    },
+    "apps/website/public/audio/hako-violet/tab-down-2.wav": {
+      "source": "546167",
+      "sha256": "b9ce20aeee199dbbac5bdd7468891f42a8aa1b76f5f90742b564187cee291a01"
+    },
+    "apps/website/public/audio/hako-violet/tab-down-3.wav": {
+      "source": "546167",
+      "sha256": "600c638a4ead19f66fd532b0badacaea38063bfb5a6ef08c5a2113b2c9f8b1ec"
+    },
+    "apps/website/public/audio/hako-violet/tab-down-4.wav": {
+      "source": "546167",
+      "sha256": "2b6e93e451d51475a38b945c9208f90a4408e97da4507820f54ae97fda7fc5b0"
+    },
+    "apps/website/public/audio/hako-violet/tab-up-1.wav": {
+      "source": "546167",
+      "sha256": "1589d746c126a17fbffe12ebec0cbf83c69a5271454d46417a578e564319470d"
+    },
+    "apps/website/public/audio/hako-violet/tab-up-2.wav": {
+      "source": "546167",
+      "sha256": "90a3a71d3c8e9bba85b3e3d180f54460b62823d7758472d84f09b630ce66fda1"
+    },
+    "apps/website/public/audio/hako-violet/tab-up-3.wav": {
+      "source": "546167",
+      "sha256": "0f948e783bb6567d3a3af98fa42404da97a21be2b472504fddc63eef88bd5423"
+    },
+    "apps/website/public/audio/hako-violet/tab-up-4.wav": {
+      "source": "546167",
+      "sha256": "2357763f1aee37c216979bac7146c5826aef3d820fffd308c64ab5823d2579e2"
+    }
+  },
+  "recipe": "tools/recorded.py",
+  "recipeSha256": "50bf499dccdb881e526ce1d7f0654e0c53301c2442f9ec03785fcbc3c949f33a",
+  "clips": "docs/audio-analysis.json",
+  "clipIndexSha256": "3cc3ba9f792493cb83182963c68dfdbcba537b3b17288e61065f3a5bf35290bc",
+  "tools": "Python 3.12, NumPy 2.2.1, SciPy 1.16.2, SoundFile 0.14.0"
+}

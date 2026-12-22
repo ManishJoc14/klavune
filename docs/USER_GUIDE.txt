@@ -1,0 +1,15 @@
+Klavune for Windows x64
+
+Read EULA.txt and PRIVACY.md before using the portable app. For support email manishjoc14@gmail.com.
+
+Run the installer for your Windows account or extract the entire portable ZIP and open Klavune.exe. Both versions share preferences. Run one copy at a time.
+
+Choose Switches to browse ten profiles and view Audio Credits and Licenses. Black ABS, Black PBT, Blue, Brown and Panda are models made from edited CC0 typing sessions. Hako Violet uses a WhiteFox recording. Try Delete, Enter, Alt and the letter keys. Turn off Uniform sounds for per-key variation.
+
+Click a keycap to listen. Live preview lights up keys when the app window has focus. Closing the window leaves sounds running in the tray. Right-click the tray icon to pause or exit. Ctrl + Alt + M toggles pause when the shortcut is available.
+
+Pause before entering sensitive information. Sounds can reveal key timing and type. Password fields are not detected. See the privacy notice for details.
+
+Use Settings to select an output device, reconnect audio, exclude programs by executable name or enable Start at login. If a headset disconnects, check the output before resuming.
+
+To uninstall, exit from the tray and remove Klavune in Windows Settings under Apps. For portable use, disable Start at login, exit and remove the extracted folder. Preferences remain in %LOCALAPPDATA%\Klavune. Back up custom sounds before removing this folder.

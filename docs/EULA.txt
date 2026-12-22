@@ -1,0 +1,38 @@
+KLAVUNE END-USER LICENSE AGREEMENT
+Free Windows edition | Version 1.0 | 22 December 2026
+
+This agreement is between you and Dharmananda Joshi, Kathmandu, Nepal, the publisher of Klavune. Contact manishjoc14@gmail.com for licensing or support.
+
+1. Your choice
+
+Read this agreement before installing or running Klavune. By choosing "I Agree" in the installer or running the portable app after reviewing these terms, you accept this agreement. If you disagree, cancel installation or delete the portable copy without running it. If you accept for an organization, you must have authority to do so.
+
+2. What you may do
+
+You receive a worldwide, nonexclusive, royalty-free license to install and use this free edition on Windows devices you own or are authorized to manage, for personal use or internal work, including paid work. You may use the portable edition, make reasonable backup copies and deploy unmodified copies within your organization with this agreement and the notices intact. Tell users about background keyboard processing and obtain any permissions required before enabling it.
+
+3. Price and future editions
+
+This edition has no subscription, trial expiry or purchase requirement. Future releases, features or services may cost money. You can keep using this edition under these terms while you comply with them. No purchase is automatic. Future paid products will require a separate choice. This license does not promise updates, support or continued availability of downloads.
+
+4. Ownership and limits
+
+Dharmananda Joshi and the respective rights holders retain their rights in Klavune. This license covers the compiled app. It grants no right to publish the source, sell or sublicense the app, distribute it outside your organization, bundle it with another product, or use its branding to imply endorsement. Share the official download link instead. Do not remove ownership notices or modify, decompile or reverse engineer proprietary components except where applicable law or a separate license permits it.
+
+Third-party software and recordings remain subject to their own terms, which take precedence for those materials. See THIRD_PARTY_NOTICES.md. This agreement places no additional restrictions on CC0 recordings. You retain your rights in sounds you supply and are responsible for permission to use them.
+
+5. Background operation
+
+Klavune receives keyboard events across applications while running. Closing the window can leave the app active in the tray. Sounds may reveal typing patterns. Pause before entering sensitive information or exit from the tray. Review the accompanying Privacy Policy before use.
+
+6. Ending the license
+
+You may end this agreement by uninstalling and deleting your copies. The publisher may terminate it for a material breach that remains uncorrected 30 days after written notice. On termination, stop using and delete the app and backups. Separate third-party rights and rights that cannot legally be waived remain intact.
+
+7. Warranty and responsibility
+
+Klavune is supplied as available. Compatibility, uninterrupted operation and error-free audio are not guaranteed. To the extent permitted by law, the publisher disclaims implied warranties and liability for indirect or consequential loss. Nothing here excludes liability for fraud, intentional misconduct, gross negligence or any liability or consumer remedy that cannot legally be excluded.
+
+8. Law and changes
+
+Nepalese law governs, subject to mandatory protections where you live. You may bring claims before any competent court or consumer authority. You are welcome to email first. An unenforceable provision does not invalidate the remaining terms. Revised licenses apply to releases offered under them and do not retroactively replace this license.

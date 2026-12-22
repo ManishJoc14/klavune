@@ -1,0 +1,8 @@
+Klavune 0.4.0 preview for Windows x64
+
+Six new sound profiles bring the total to ten. The Switches menu stays visible after selection. It also contains the recording credits and licenses. Clicking a keycap no longer draws an inner rectangle.
+
+Black ABS, Black PBT, Blue, Brown and Panda are modeled from edited recordings. The Hako Violet profile uses a WhiteFox recording. Desktop and browser playback use the same sample banks.
+
+Known limitations
+Windows 11 tested. Windows 10 compatibility remains unverified. The visual keyboard uses a compact US layout. Device changes may require reconnecting audio. Password fields are not detected. Updates are manual.

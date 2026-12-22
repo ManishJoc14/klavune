@@ -1,0 +1,5 @@
+Klavune for Windows x64 is preparing for Microsoft Store submission.
+
+Try the keyboard in your browser. Click a key, choose a sound and type while the keyboard has focus. Move focus away to stop. Avoid entering sensitive information.
+
+Support: manishjoc14@gmail.com
