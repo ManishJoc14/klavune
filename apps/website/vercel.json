@@ -1,0 +1,22 @@
+{
+  "framework": null,
+  "buildCommand": "python3 build.py",
+  "outputDirectory": "out",
+  "rewrites": [
+    {
+      "source": "/privacy",
+      "destination": "/privacy.txt"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/privacy.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ]
+}

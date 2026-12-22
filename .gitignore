@@ -19,3 +19,4 @@ apps/website/banks.js
 benchmarks/*.png
 benchmarks/*.wav
 docs/MASTER_REQUEST.md
+apps/website/out/
