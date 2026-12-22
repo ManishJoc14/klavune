@@ -4,3 +4,5 @@
 assets/recordings/*.txt -text
 docs/audio-analysis.json -text
 tools/recorded.py -text
+
+*.exe binary

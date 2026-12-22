@@ -5,13 +5,21 @@ validate(json.loads(REGISTRY.read_text()))
 site=P('apps/website')
 out=site/'downloads'
 out.mkdir(exist_ok=True)
-downloads=['THIRD_PARTY_NOTICES.md']
-for f in downloads:shutil.copyfile(P(f),out/f)
+downloads=['THIRD_PARTY_NOTICES.md','Klavune-Setup.exe','SHA256SUMS.txt']
+release=P('releases/windows/0.4.0')
+from hashlib import sha256
+metadata=json.loads((release/'release.json').read_text())
+installer=(release/'Klavune-Setup.exe').read_bytes()
+expected=sha256(installer).hexdigest()
+if expected!=metadata['sha256'] or len(installer)!=metadata['bytes'] or (release/'SHA256SUMS.txt').read_text().split()!=[expected,'Klavune-Setup.exe']:
+    raise ValueError('Installer checksum mismatch')
+for f in downloads:
+    shutil.copyfile(P(f) if f=='THIRD_PARTY_NOTICES.md' else release/f,out/f)
 banks=[base64.b64encode((P('soundpacks')/name/'bank.ktb').read_bytes()).decode() for name in ['velvet','obsidian','crystal','midnight','black-abs', 'black-pbt', 'blue', 'brown', 'panda', 'hako-violet']]
 def read(name):return json.loads(P('benchmarks',name+'.json').read_text(encoding='utf-8-sig'))
 metrics=f"On one Windows 11 laptop, the 0.1.0 background audio test used {read('idle')['workingSet']/1e6:.1f} MB of working memory. During synthetic typing, CPU use averaged {read('active')['cpuPercent']:.2f}% across eight logical processors. Each measurement lasted about four seconds."
 (site/'banks.js').write_text('const banks='+json.dumps(banks)+',metrics='+json.dumps(metrics)+';')
-documents={'guide':'STORE_GUIDE.txt','release':'CHANGELOG.txt','performance':'PERFORMANCE.md','privacy':'PRIVACY.md','terms':'TERMS.txt','eula':'EULA.txt'}
+documents={'guide':'USER_GUIDE.txt','release':'CHANGELOG.txt','performance':'PERFORMANCE.md','privacy':'PRIVACY.md','terms':'TERMS.txt','eula':'EULA.txt'}
 for target,source in documents.items():
     shutil.copyfile(P('docs',source),site/(target+'.txt'))
 
