@@ -33,7 +33,7 @@ await page.locator('#next').click()
 await page.waitForTimeout(200)
 assert(await page.evaluate(()=>step>0))
 if(width===1440){
-assert.equal(await page.locator('a[download],a[href$=".exe"],a[href$=".zip"]').count(),0)
+assert.equal(await page.locator('a[href="https://apps.microsoft.com/detail/9N697DSJH6LM"]').count(),2)
 }
 assert.deepEqual(errors,[])
 console.log('Passed',width)
