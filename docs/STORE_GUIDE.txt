@@ -1,4 +1,5 @@
-Klavune for Windows x64 is preparing for Microsoft Store submission.
+Klavune is available in Microsoft Store for Windows x64.
+https://apps.microsoft.com/detail/9N697DSJH6LM
 
 Try the keyboard in your browser. Click a key, choose a sound and type while the keyboard has focus. Move focus away to stop. Avoid entering sensitive information.
 

@@ -115,4 +115,4 @@ const faq=[
  ['How do I uninstall it?','Exit from the tray and remove Klavune in Windows Settings under Apps.']]
 for(const [q,a] of faq){const d=document.createElement('details');d.innerHTML='<summary>'+q+'</summary><p>'+a+'</p>';$('#faq').append(d)}
 $('#stats').textContent=metrics
-$('#version').textContent='Windows x64 · Free preview · 0.4.0 · Unsigned direct installer'
+$('#version').textContent='Free · Windows x64 · Available in Microsoft Store'
