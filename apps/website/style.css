@@ -7,3 +7,11 @@
 .hero:has(#play:focus-visible) [role="status"]{color:var(--tone);font-weight:600}
 
 footer .maker-credit{flex-basis:100%;margin:12px 0 0;font-size:16px;color:#eeefe9}
+
+.header-downloads,.download-actions{display:flex;align-items:center;gap:12px}
+.header-downloads{margin-left:auto}
+.download-icon{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:1px solid #555e58;border-radius:50%;color:var(--tone)}
+.download-actions{justify-content:center;flex-wrap:wrap}
+.download-actions .pill{display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.download-actions .installer-button{background:transparent;color:var(--tone);border:1px solid var(--tone)}
+@media(max-width:500px){.header-downloads{gap:8px}.header-downloads .pill{font-size:11px;padding:10px 12px}.download-icon{min-width:38px;min-height:38px}.download-actions{flex-direction:column}.download-actions .pill{width:100%;max-width:340px;font-size:15px}}
